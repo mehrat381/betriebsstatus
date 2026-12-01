@@ -9,7 +9,7 @@
    "name": "Bahnen & Lifte",
    "subdivide": true,
    "total": 32,
-   "open": 10,
+   "open": 12,
    "subcategories": [
     {
      "nr": 2,
@@ -400,10 +400,10 @@
        "id": 96,
        "name": "Arven",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 20,
        "firstRide": "09:00",
        "lastRide": "16:45",
@@ -514,10 +514,10 @@
        "id": 100,
        "name": "Eigernordwand",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 27,
        "firstRide": "08:30",
        "lastRide": "16:30",
@@ -596,7 +596,7 @@
       }
      ],
      "total": 14,
-     "open": 0
+     "open": 2
     }
    ]
   },
@@ -2306,5 +2306,5 @@
    ]
   }
  ],
- "updated": "2026-11-27T16:42:33+01:00"
+ "updated": "2026-12-01T03:58:14+01:00"
 }
