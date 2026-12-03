@@ -156,7 +156,7 @@
        "isOpen": true,
        "sort": 8,
        "firstRide": "08:30",
-       "lastRide": "16:15",
+       "lastRide": "15:45",
        "info": "Betriebszeiten · Täglich 08:30-16:15 ab 25.01.2026 16:15",
        "website": "https://www.schilthorn.ch",
        "type": "Sesselbahn 2er"
@@ -186,7 +186,7 @@
        "isOpen": true,
        "sort": 10,
        "firstRide": "08:30",
-       "lastRide": "16:15",
+       "lastRide": "15:45",
        "info": "Betriebszeiten · Ab 22.11.2025 täglich 09:00-15:45 · ab 25.01.2026 bis 16:15",
        "website": "https://www.schilthorn.ch",
        "type": "Sesselbahn 2er"
@@ -201,7 +201,7 @@
        "isOpen": true,
        "sort": 11,
        "firstRide": "08:30",
-       "lastRide": "16:15",
+       "lastRide": "15:45",
        "info": "Betriebszeiten · Ab 22.11.2025 täglich 09:00-15:45 · ab 25.01.2026 bis 16:15",
        "website": "https://www.schilthorn.ch",
        "type": "Sesselbahn 4er"
@@ -969,5 +969,5 @@
    ]
   }
  ],
- "updated": "2026-12-01T21:50:34+01:00"
+ "updated": "2026-12-03T19:30:10+01:00"
 }
