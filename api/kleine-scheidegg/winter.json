@@ -9,7 +9,7 @@
    "name": "Bahnen & Lifte",
    "subdivide": true,
    "total": 32,
-   "open": 10,
+   "open": 18,
    "subcategories": [
     {
      "nr": 2,
@@ -232,10 +232,10 @@
        "id": 121,
        "name": "Wengen – Allmend",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 6,
        "info": "Betriebszeiten",
        "links": [
@@ -250,10 +250,10 @@
        "id": 94,
        "name": "Allmend – Wengernalp",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 7,
        "info": "Betriebszeiten",
        "links": [
@@ -268,10 +268,10 @@
        "id": 123,
        "name": "Wengernalp – Kleine Scheidegg",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 8,
        "info": "Betriebszeiten",
        "links": [
@@ -286,10 +286,10 @@
        "id": 115,
        "name": "Lauterbrunnen – Kleine Scheidegg",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 9,
        "info": "Betriebszeiten",
        "links": [
@@ -356,7 +356,7 @@
       }
      ],
      "total": 13,
-     "open": 9
+     "open": 13
     },
     {
      "nr": 5,
@@ -400,10 +400,10 @@
        "id": 96,
        "name": "Arven",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 20,
        "firstRide": "09:00",
        "lastRide": "16:45",
@@ -420,9 +420,9 @@
        "id": 108,
        "name": "Gummi",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
+       "status": "unknown",
+       "statusLabel": "unbekannt",
+       "statusCode": 0,
        "isOpen": false,
        "sort": 21,
        "firstRide": "09:00",
@@ -440,10 +440,10 @@
        "id": 114,
        "name": "Lauberhorn",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 22,
        "firstRide": "09:00",
        "lastRide": "16:30",
@@ -460,9 +460,9 @@
        "id": 111,
        "name": "Innerwengen",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
+       "status": "unknown",
+       "statusLabel": "unbekannt",
+       "statusCode": 0,
        "isOpen": false,
        "sort": 23,
        "firstRide": "09:00",
@@ -474,10 +474,10 @@
        "id": 125,
        "name": "Wixi",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 25,
        "firstRide": "09:00",
        "lastRide": "16:30",
@@ -494,9 +494,9 @@
        "id": 110,
        "name": "Honegg",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
+       "status": "unknown",
+       "statusLabel": "unbekannt",
+       "statusCode": 0,
        "isOpen": false,
        "sort": 26,
        "firstRide": "09:00",
@@ -514,10 +514,10 @@
        "id": 100,
        "name": "Eigernordwand",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 27,
        "firstRide": "08:30",
        "lastRide": "16:30",
@@ -534,9 +534,9 @@
        "id": 98,
        "name": "Bumps",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
+       "status": "unknown",
+       "statusLabel": "unbekannt",
+       "statusCode": 0,
        "isOpen": false,
        "sort": 28,
        "firstRide": "09:30",
@@ -596,7 +596,7 @@
       }
      ],
      "total": 14,
-     "open": 0
+     "open": 4
     }
    ]
   },
@@ -605,7 +605,7 @@
    "name": "Pisten",
    "subdivide": true,
    "total": 60,
-   "open": 0,
+   "open": 9,
    "subcategories": [
     {
      "nr": 1,
@@ -711,10 +711,10 @@
        "id": 111,
        "name": "Phenix",
        "label": "25",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 32,
        "lengthMeter": 1810,
        "type": "Blaue Piste"
@@ -723,10 +723,10 @@
        "id": 728,
        "name": "Schwarzen",
        "label": "31",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 35,
        "lengthMeter": 1400,
        "type": "Blaue Piste"
@@ -814,7 +814,7 @@
       }
      ],
      "total": 17,
-     "open": 0
+     "open": 2
     },
     {
      "nr": 13,
@@ -1023,10 +1023,10 @@
        "id": 101,
        "name": "Kleine Scheidegg - Arven",
        "label": "21",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 21,
        "lengthMeter": 1710,
        "type": "Rote Piste"
@@ -1094,10 +1094,10 @@
        "id": 112,
        "name": "Punchball",
        "label": "26",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 33,
        "lengthMeter": 2050,
        "type": "Rote Piste"
@@ -1130,10 +1130,10 @@
        "id": 129,
        "name": "Lauberhorn",
        "label": "42",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 49,
        "lengthMeter": 2040,
        "type": "Rote Piste"
@@ -1154,10 +1154,10 @@
        "id": 131,
        "name": "Engi",
        "label": "44",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 51,
        "lengthMeter": 2160,
        "type": "Rote Piste"
@@ -1176,7 +1176,7 @@
       }
      ],
      "total": 27,
-     "open": 0
+     "open": 4
     },
     {
      "nr": 3,
@@ -1234,10 +1234,10 @@
        "id": 119,
        "name": "Black - Rock",
        "label": "32",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 37,
        "lengthMeter": 2160,
        "type": "Schwarze Piste"
@@ -1304,7 +1304,7 @@
       }
      ],
      "total": 10,
-     "open": 0
+     "open": 1
     },
     {
      "nr": 8,
@@ -1314,10 +1314,10 @@
        "id": 140,
        "name": "Skiliftpisten A Kleine Scheidegg",
        "label": "",
-       "status": "unknown",
-       "statusLabel": "unbekannt",
-       "statusCode": 0,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 56,
        "lengthMeter": 14000,
        "type": "Talabfahrt"
@@ -1326,10 +1326,10 @@
        "id": 141,
        "name": "Skiliftpisten B Kleine Scheidegg",
        "label": "",
-       "status": "unknown",
-       "statusLabel": "unbekannt",
-       "statusCode": 0,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 57,
        "lengthMeter": 30000,
        "type": "Talabfahrt"
@@ -1360,7 +1360,7 @@
       }
      ],
      "total": 4,
-     "open": 0
+     "open": 2
     }
    ]
   },
@@ -1595,7 +1595,7 @@
    "name": "Wanderwege",
    "subdivide": false,
    "total": 15,
-   "open": 1,
+   "open": 6,
    "subcategories": [
     {
      "nr": 2,
@@ -1666,10 +1666,10 @@
        "id": 35,
        "name": "Alpiglen - Brandegg (Eiger Run)",
        "label": "64",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 33,
        "type": "Wanderweg"
       },
@@ -1677,10 +1677,10 @@
        "id": 36,
        "name": "Brandegg - Grindelwald Grund (Eiger Run)",
        "label": "64",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 34,
        "type": "Wanderweg"
       },
@@ -1688,10 +1688,10 @@
        "id": 120,
        "name": "Alpiglen - Brandegg (Eiger Run - schwer/difficult)",
        "label": "64",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 35,
        "type": "Wanderweg"
       },
@@ -1710,10 +1710,10 @@
        "id": 40,
        "name": "Kleine Scheidegg - Wengernalp (Fox Run)",
        "label": "66",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 37,
        "lengthMeter": 2000,
        "type": "Wanderweg"
@@ -1734,10 +1734,10 @@
        "id": 39,
        "name": "Allmend - Wengen Dorf (Fox Run)",
        "label": "66",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 39,
        "lengthMeter": 5500,
        "type": "Wanderweg"
@@ -1778,7 +1778,7 @@
       }
      ],
      "total": 15,
-     "open": 1
+     "open": 6
     }
    ]
   },
@@ -1893,9 +1893,9 @@
        "id": 12,
        "name": "Lauberhorn-live",
        "label": "",
-       "status": "unknown",
-       "statusLabel": "unbekannt",
-       "statusCode": 0,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
        "isOpen": false,
        "sort": 5,
        "type": "Ski Spezial"
@@ -1963,7 +1963,7 @@
    "name": "Gastronomie",
    "subdivide": false,
    "total": 30,
-   "open": 6,
+   "open": 8,
    "subcategories": [
     {
      "nr": 2,
@@ -2061,10 +2061,10 @@
        "id": 21,
        "name": "Eigernordwand",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 0,
        "type": "Restaurant"
       },
@@ -2083,10 +2083,10 @@
        "id": 22,
        "name": "Grindelwaldblick",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 0,
        "type": "Restaurant"
       },
@@ -2301,10 +2301,10 @@
       }
      ],
      "total": 30,
-     "open": 6
+     "open": 8
     }
    ]
   }
  ],
- "updated": "2026-12-01T21:50:34+01:00"
+ "updated": "2026-12-04T19:52:28+01:00"
 }
