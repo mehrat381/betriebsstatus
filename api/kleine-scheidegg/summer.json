@@ -541,7 +541,7 @@
    "name": "Wanderwege",
    "subdivide": false,
    "total": 25,
-   "open": 3,
+   "open": 2,
    "subcategories": [
     {
      "nr": 2,
@@ -650,10 +650,10 @@
        "id": 1270,
        "name": "Grindelwald – Brandegg",
        "label": "34",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 10,
        "type": "Wanderweg"
       },
@@ -824,7 +824,7 @@
       }
      ],
      "total": 25,
-     "open": 3
+     "open": 2
     }
    ]
   },
@@ -1251,5 +1251,5 @@
    ]
   }
  ],
- "updated": "2026-12-04T19:52:28+01:00"
+ "updated": "2026-12-05T10:49:32+01:00"
 }
