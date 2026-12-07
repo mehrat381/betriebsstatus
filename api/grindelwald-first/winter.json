@@ -9,7 +9,7 @@
    "name": "Bahnen & Lifte",
    "subdivide": true,
    "total": 10,
-   "open": 4,
+   "open": 3,
    "subcategories": [
     {
      "nr": 2,
@@ -151,10 +151,10 @@
        "id": 131,
        "name": "Grindel",
        "label": "",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 10,
        "firstRide": "09:00",
        "lastRide": "16:30",
@@ -229,7 +229,7 @@
       }
      ],
      "total": 6,
-     "open": 1
+     "open": 0
     }
    ]
   },
@@ -238,7 +238,7 @@
    "name": "Pisten",
    "subdivide": true,
    "total": 27,
-   "open": 1,
+   "open": 0,
    "subcategories": [
     {
      "nr": 1,
@@ -492,10 +492,10 @@
        "id": 162,
        "name": "Faxhubel Ost",
        "label": "7",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 24,
        "lengthMeter": 1530,
        "type": "Rote Piste"
@@ -514,7 +514,7 @@
       }
      ],
      "total": 8,
-     "open": 1
+     "open": 0
     },
     {
      "nr": 3,
@@ -1611,5 +1611,5 @@
    ]
   }
  ],
- "updated": "2026-12-05T10:49:32+01:00"
+ "updated": "2026-12-07T17:23:33+01:00"
 }
