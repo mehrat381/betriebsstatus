@@ -1397,7 +1397,7 @@
    "name": "Gastronomie",
    "subdivide": false,
    "total": 17,
-   "open": 2,
+   "open": 1,
    "subcategories": [
     {
      "nr": 1,
@@ -1553,10 +1553,10 @@
        "id": 58,
        "name": "Schreckfeld",
        "label": "",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 0,
        "type": "Restaurant"
       },
@@ -1606,10 +1606,10 @@
       }
      ],
      "total": 13,
-     "open": 2
+     "open": 1
     }
    ]
   }
  ],
- "updated": "2026-12-07T17:23:33+01:00"
+ "updated": "2026-12-08T18:03:09+01:00"
 }
