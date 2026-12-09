@@ -648,7 +648,7 @@
    "name": "Schlittelwege",
    "subdivide": false,
    "total": 11,
-   "open": 1,
+   "open": 0,
    "subcategories": [
     {
      "nr": 9,
@@ -718,10 +718,10 @@
        "id": 189,
        "name": "First - Schreckfeld",
        "label": "53",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 5,
        "lengthMeter": 3000,
        "type": "Schlitteln"
@@ -787,7 +787,7 @@
       }
      ],
      "total": 11,
-     "open": 1
+     "open": 0
     }
    ]
   },
@@ -796,7 +796,7 @@
    "name": "Wanderwege",
    "subdivide": false,
    "total": 15,
-   "open": 4,
+   "open": 2,
    "subcategories": [
     {
      "nr": 2,
@@ -806,10 +806,10 @@
        "id": 67,
        "name": "First - Bachalpsee",
        "label": "50",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 33,
        "info": "Details zur Winterwanderung First - Bachalpsee",
        "links": [
@@ -894,10 +894,10 @@
        "id": 73,
        "name": "First - Schreckfeld",
        "label": "53",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 43,
        "lengthMeter": 3000,
        "type": "Wanderweg"
@@ -986,7 +986,7 @@
       }
      ],
      "total": 15,
-     "open": 4
+     "open": 2
     }
    ]
   },
@@ -1107,7 +1107,7 @@
    "name": "Freizeit & Angebote",
    "subdivide": false,
    "total": 17,
-   "open": 3,
+   "open": 1,
    "subcategories": [
     {
      "nr": 3,
@@ -1289,10 +1289,10 @@
        "id": 17,
        "name": "First Flyer",
        "label": "",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 0,
        "info": "Betriebszeiten · Vorbehältlich Wind- und Wetterverhältnisse. · Information · Je nach Gästeaufkommen kann es zu Wartezeiten kommen.",
        "links": [
@@ -1311,10 +1311,10 @@
        "id": 19,
        "name": "First Glider",
        "label": "",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 2,
        "info": "Betriebszeiten · Vorbehältlich Wind- und Wetterverhältnisse. · Information · Je nach Gästeaufkommen kann es zu Wartezeiten kommen.",
        "links": [
@@ -1331,7 +1331,7 @@
       }
      ],
      "total": 2,
-     "open": 2
+     "open": 0
     },
     {
      "nr": 76,
@@ -1611,5 +1611,5 @@
    ]
   }
  ],
- "updated": "2026-12-08T18:03:09+01:00"
+ "updated": "2026-12-09T16:33:36+01:00"
 }
