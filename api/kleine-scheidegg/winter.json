@@ -9,7 +9,7 @@
    "name": "Bahnen & Lifte",
    "subdivide": true,
    "total": 32,
-   "open": 18,
+   "open": 24,
    "subcategories": [
     {
      "nr": 2,
@@ -22,10 +22,10 @@
        "id": 105,
        "name": "Grindelwald Grund – Holenstein",
        "label": "",
-       "status": "preparation",
-       "statusLabel": "in Vorbereitung",
-       "statusCode": 3,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 13,
        "info": "Betriebszeiten",
        "links": [
@@ -40,10 +40,10 @@
        "id": 109,
        "name": "Holenstein – Männlichen",
        "label": "",
-       "status": "preparation",
-       "statusLabel": "in Vorbereitung",
-       "statusCode": 3,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 14,
        "info": "Betriebszeiten",
        "links": [
@@ -58,10 +58,10 @@
        "id": 106,
        "name": "Grindelwald Grund – Männlichen",
        "label": "",
-       "status": "preparation",
-       "statusLabel": "in Vorbereitung",
-       "statusCode": 3,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 15,
        "info": "Gondelbahn Grindelwald Männlichen · Saisonzeiten: · 07.12.2024 bis 06.04.2025 · 7. Dezember 2024 bis 24. Januar 2025 · ab Grindelwald Terminal: 8.00 – 16.00 Uhr · Letzte Talfahrt ab Männlichen: 16.30 Uhr · 25. Januar bis 6. April 2025 · ab Grindelwald Terminal: 8.00 – 16.30 Uhr · Letzte Talfahrt ab Männlichen",
        "type": "Gondelbahn"
@@ -86,7 +86,7 @@
       }
      ],
      "total": 4,
-     "open": 1
+     "open": 4
     },
     {
      "nr": 1,
@@ -99,10 +99,10 @@
        "id": 122,
        "name": "Wengen – Männlichen",
        "label": "",
-       "status": "preparation",
-       "statusLabel": "in Vorbereitung",
-       "statusCode": 3,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 17,
        "firstRide": "08:15",
        "lastRide": "16:30",
@@ -111,7 +111,7 @@
       }
      ],
      "total": 1,
-     "open": 0
+     "open": 1
     },
     {
      "nr": 11,
@@ -386,10 +386,10 @@
        "id": 117,
        "name": "Läger",
        "label": "",
-       "status": "preparation",
-       "statusLabel": "in Vorbereitung",
-       "statusCode": 3,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 19,
        "firstRide": "09:00",
        "lastRide": "16:30",
@@ -420,10 +420,10 @@
        "id": 108,
        "name": "Gummi",
        "label": "",
-       "status": "preparation",
-       "statusLabel": "in Vorbereitung",
-       "statusCode": 3,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 21,
        "firstRide": "09:00",
        "lastRide": "16:30",
@@ -570,9 +570,9 @@
        "id": 118,
        "name": "Männlichen",
        "label": "",
-       "status": "unknown",
-       "statusLabel": "unbekannt",
-       "statusCode": 0,
+       "status": "preparation",
+       "statusLabel": "in Vorbereitung",
+       "statusCode": 3,
        "isOpen": false,
        "sort": 31,
        "firstRide": "08:30",
@@ -596,7 +596,7 @@
       }
      ],
      "total": 14,
-     "open": 4
+     "open": 6
     }
    ]
   },
@@ -605,7 +605,7 @@
    "name": "Pisten",
    "subdivide": true,
    "total": 60,
-   "open": 9,
+   "open": 16,
    "subcategories": [
     {
      "nr": 1,
@@ -627,10 +627,10 @@
        "id": 137,
        "name": "Läger",
        "label": "6",
-       "status": "unknown",
-       "statusLabel": "unbekannt",
-       "statusCode": 0,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 10,
        "lengthMeter": 3050,
        "type": "Blaue Piste"
@@ -814,7 +814,7 @@
       }
      ],
      "total": 17,
-     "open": 2
+     "open": 3
     },
     {
      "nr": 13,
@@ -856,10 +856,10 @@
        "id": 115,
        "name": "Männlichen",
        "label": "3",
-       "status": "unknown",
-       "statusLabel": "unbekannt",
-       "statusCode": 0,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 3,
        "lengthMeter": 3070,
        "type": "Rote Piste"
@@ -868,10 +868,10 @@
        "id": 117,
        "name": "Männlichenlift Talst. - Holenstein",
        "label": "3",
-       "status": "unknown",
-       "statusLabel": "unbekannt",
-       "statusCode": 0,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 4,
        "lengthMeter": 1600,
        "type": "Rote Piste"
@@ -892,10 +892,10 @@
        "id": 116,
        "name": "Männlichen Holenstein (Eggboden)",
        "label": "3",
-       "status": "unknown",
-       "statusLabel": "unbekannt",
-       "statusCode": 0,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 6,
        "lengthMeter": 550,
        "type": "Rote Piste"
@@ -952,10 +952,10 @@
        "id": 297,
        "name": "Gummi Süd",
        "label": "8b",
-       "status": "unknown",
-       "statusLabel": "unbekannt",
-       "statusCode": 0,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 13,
        "type": "Rote Piste"
       },
@@ -987,10 +987,10 @@
        "id": 95,
        "name": "Honegg - Seeli",
        "label": "13",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 17,
        "lengthMeter": 2280,
        "type": "Rote Piste"
@@ -1011,10 +1011,10 @@
        "id": 98,
        "name": "Männlichen -> Scheidegg",
        "label": "18",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 20,
        "lengthMeter": 450,
        "type": "Rote Piste"
@@ -1176,7 +1176,7 @@
       }
      ],
      "total": 27,
-     "open": 4
+     "open": 10
     },
     {
      "nr": 3,
@@ -1369,7 +1369,7 @@
    "name": "Schlittelwege",
    "subdivide": false,
    "total": 18,
-   "open": 1,
+   "open": 3,
    "subcategories": [
     {
      "nr": 9,
@@ -1379,10 +1379,10 @@
        "id": 167,
        "name": "Männlichen Gipfel",
        "label": "60",
-       "status": "unknown",
-       "statusLabel": "unbekannt",
-       "statusCode": 0,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 0,
        "lengthMeter": 1800,
        "type": "Schlitteln"
@@ -1391,10 +1391,10 @@
        "id": 168,
        "name": "Easy Männlichen - Holenstein",
        "label": "61",
-       "status": "unknown",
-       "statusLabel": "unbekannt",
-       "statusCode": 0,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 1,
        "lengthMeter": 4500,
        "type": "Schlitteln"
@@ -1586,7 +1586,7 @@
       }
      ],
      "total": 18,
-     "open": 1
+     "open": 3
     }
    ]
   },
@@ -1595,7 +1595,7 @@
    "name": "Wanderwege",
    "subdivide": false,
    "total": 15,
-   "open": 6,
+   "open": 8,
    "subcategories": [
     {
      "nr": 2,
@@ -1605,10 +1605,10 @@
        "id": 31,
        "name": "Royal Walk Männlichen Gipfel",
        "label": "60",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 28,
        "lengthMeter": 800,
        "type": "Wanderweg"
@@ -1617,10 +1617,10 @@
        "id": 32,
        "name": "Easy Männlichen - Holenstein",
        "label": "61",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 29,
        "lengthMeter": 3000,
        "info": "Dauer: 1:45 h",
@@ -1778,7 +1778,7 @@
       }
      ],
      "total": 15,
-     "open": 6
+     "open": 8
     }
    ]
   },
@@ -1814,8 +1814,8 @@
    "nr": 8,
    "name": "Freizeit & Angebote",
    "subdivide": false,
-   "total": 9,
-   "open": 0,
+   "total": 10,
+   "open": 2,
    "subcategories": [
     {
      "nr": 3,
@@ -1825,9 +1825,9 @@
        "id": 890,
        "name": "ATC (Avalanche Training Center)",
        "label": "",
-       "status": "unknown",
-       "statusLabel": "unbekannt",
-       "statusCode": 0,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
        "isOpen": false,
        "sort": 0,
        "type": "Avalanche Training Center"
@@ -1860,13 +1860,24 @@
      "name": "Kinderskiland",
      "items": [
       {
+       "id": 1358,
+       "name": "Lily Funpark Scheidegg",
+       "label": "",
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
+       "sort": 0,
+       "type": "Kinderskiland"
+      },
+      {
        "id": 11,
        "name": "Kinderparadies Männlichen",
        "label": "",
-       "status": "unknown",
-       "statusLabel": "unbekannt",
-       "statusCode": 0,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 1,
        "type": "Kinderskiland"
       },
@@ -1882,8 +1893,8 @@
        "type": "Kinderskiland"
       }
      ],
-     "total": 2,
-     "open": 0
+     "total": 3,
+     "open": 1
     },
     {
      "nr": 76,
@@ -1904,9 +1915,9 @@
        "id": 9,
        "name": "Lauberhorn Rennstrecke (Zeitmessung Haneggschuss)",
        "label": "",
-       "status": "unknown",
-       "statusLabel": "unbekannt",
-       "statusCode": 0,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
        "isOpen": false,
        "sort": 6,
        "type": "Ski Spezial"
@@ -1915,9 +1926,9 @@
        "id": 16,
        "name": "Trainingsstrecke mit Zeitmessung",
        "label": "",
-       "status": "unknown",
-       "statusLabel": "unbekannt",
-       "statusCode": 0,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
        "isOpen": false,
        "sort": 7,
        "type": "Ski Spezial"
@@ -1926,9 +1937,9 @@
        "id": 15,
        "name": "Trainingspiste Männlichen",
        "label": "",
-       "status": "unknown",
-       "statusLabel": "unbekannt",
-       "statusCode": 0,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
        "isOpen": false,
        "sort": 8,
        "type": "Ski Spezial"
@@ -1945,16 +1956,16 @@
        "id": 14,
        "name": "Rent NetWork-Mietstelle Männlichen",
        "label": "",
-       "status": "unknown",
-       "statusLabel": "unbekannt",
-       "statusCode": 0,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 4,
        "type": "Ski Vermietung"
       }
      ],
      "total": 1,
-     "open": 0
+     "open": 1
     }
    ]
   },
@@ -1963,7 +1974,7 @@
    "name": "Gastronomie",
    "subdivide": false,
    "total": 30,
-   "open": 8,
+   "open": 13,
    "subcategories": [
     {
      "nr": 2,
@@ -2028,10 +2039,10 @@
        "id": 19,
        "name": "Brandegg",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 0,
        "type": "Restaurant"
       },
@@ -2039,10 +2050,10 @@
        "id": 15,
        "name": "Buschdiglen-Bar",
        "label": "",
-       "status": "unknown",
-       "statusLabel": "unbekannt",
-       "statusCode": 0,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 0,
        "type": "Restaurant"
       },
@@ -2138,10 +2149,10 @@
        "id": 27,
        "name": "Männlichen",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 0,
        "type": "Restaurant"
       },
@@ -2248,10 +2259,10 @@
        "id": 38,
        "name": "Startbar Lauberhorn",
        "label": "",
-       "status": "unknown",
-       "statusLabel": "unbekannt",
-       "statusCode": 0,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 0,
        "type": "Restaurant"
       },
@@ -2259,10 +2270,10 @@
        "id": 36,
        "name": "The Wall Bar",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 0,
        "type": "Restaurant"
       },
@@ -2301,10 +2312,10 @@
       }
      ],
      "total": 30,
-     "open": 8
+     "open": 13
     }
    ]
   }
  ],
- "updated": "2026-12-11T12:43:54+01:00"
+ "updated": "2026-12-12T05:34:08+01:00"
 }

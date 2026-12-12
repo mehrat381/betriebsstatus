@@ -9,7 +9,7 @@
    "name": "Bahnen & Lifte",
    "subdivide": true,
    "total": 6,
-   "open": 5,
+   "open": 6,
    "subcategories": [
     {
      "nr": 1,
@@ -22,10 +22,10 @@
        "id": 573,
        "name": "Stechelberg – Mürren",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 1,
        "firstRide": "08:01",
        "lastRide": "17:51",
@@ -93,7 +93,7 @@
       }
      ],
      "total": 5,
-     "open": 4
+     "open": 5
     },
     {
      "nr": 9,
@@ -281,5 +281,5 @@
    ]
   }
  ],
- "updated": "2026-12-11T12:43:54+01:00"
+ "updated": "2026-12-12T05:34:08+01:00"
 }

@@ -9,7 +9,7 @@
    "name": "Bahnen & Lifte",
    "subdivide": true,
    "total": 10,
-   "open": 3,
+   "open": 4,
    "subcategories": [
     {
      "nr": 2,
@@ -151,10 +151,10 @@
        "id": 131,
        "name": "Grindel",
        "label": "",
-       "status": "preparation",
-       "statusLabel": "in Vorbereitung",
-       "statusCode": 3,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 10,
        "firstRide": "09:00",
        "lastRide": "16:30",
@@ -229,7 +229,7 @@
       }
      ],
      "total": 6,
-     "open": 0
+     "open": 1
     }
    ]
   },
@@ -238,7 +238,7 @@
    "name": "Pisten",
    "subdivide": true,
    "total": 27,
-   "open": 0,
+   "open": 2,
    "subcategories": [
     {
      "nr": 1,
@@ -378,10 +378,10 @@
        "id": 1168,
        "name": "Berme",
        "label": "3a",
-       "status": "preparation",
-       "statusLabel": "in Vorbereitung",
-       "statusCode": 3,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 20,
        "type": "Blaue Piste"
       },
@@ -411,7 +411,7 @@
       }
      ],
      "total": 14,
-     "open": 0
+     "open": 1
     },
     {
      "nr": 2,
@@ -492,10 +492,10 @@
        "id": 162,
        "name": "Faxhubel Ost",
        "label": "7",
-       "status": "preparation",
-       "statusLabel": "in Vorbereitung",
-       "statusCode": 3,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 24,
        "lengthMeter": 1530,
        "type": "Rote Piste"
@@ -514,7 +514,7 @@
       }
      ],
      "total": 8,
-     "open": 0
+     "open": 1
     },
     {
      "nr": 3,
@@ -648,7 +648,7 @@
    "name": "Schlittelwege",
    "subdivide": false,
    "total": 11,
-   "open": 0,
+   "open": 1,
    "subcategories": [
     {
      "nr": 9,
@@ -718,10 +718,10 @@
        "id": 189,
        "name": "First - Schreckfeld",
        "label": "53",
-       "status": "preparation",
-       "statusLabel": "in Vorbereitung",
-       "statusCode": 3,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 5,
        "lengthMeter": 3000,
        "type": "Schlitteln"
@@ -787,7 +787,7 @@
       }
      ],
      "total": 11,
-     "open": 0
+     "open": 1
     }
    ]
   },
@@ -796,7 +796,7 @@
    "name": "Wanderwege",
    "subdivide": false,
    "total": 15,
-   "open": 2,
+   "open": 4,
    "subcategories": [
     {
      "nr": 2,
@@ -806,10 +806,10 @@
        "id": 67,
        "name": "First - Bachalpsee",
        "label": "50",
-       "status": "preparation",
-       "statusLabel": "in Vorbereitung",
-       "statusCode": 3,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 33,
        "info": "Details zur Winterwanderung First - Bachalpsee",
        "links": [
@@ -894,10 +894,10 @@
        "id": 73,
        "name": "First - Schreckfeld",
        "label": "53",
-       "status": "preparation",
-       "statusLabel": "in Vorbereitung",
-       "statusCode": 3,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 43,
        "lengthMeter": 3000,
        "type": "Wanderweg"
@@ -986,7 +986,7 @@
       }
      ],
      "total": 15,
-     "open": 2
+     "open": 4
     }
    ]
   },
@@ -1106,7 +1106,7 @@
    "nr": 8,
    "name": "Freizeit & Angebote",
    "subdivide": false,
-   "total": 17,
+   "total": 18,
    "open": 1,
    "subcategories": [
     {
@@ -1389,6 +1389,25 @@
      ],
      "total": 1,
      "open": 0
+    },
+    {
+     "nr": 9,
+     "name": "Snowpark",
+     "items": [
+      {
+       "id": 1357,
+       "name": "Freestyle-Park  Gänsböden",
+       "label": "",
+       "status": "unknown",
+       "statusLabel": "unbekannt",
+       "statusCode": 0,
+       "isOpen": false,
+       "sort": 0,
+       "type": "Snowpark"
+      }
+     ],
+     "total": 1,
+     "open": 0
     }
    ]
   },
@@ -1611,5 +1630,5 @@
    ]
   }
  ],
- "updated": "2026-12-11T12:43:54+01:00"
+ "updated": "2026-12-12T05:34:08+01:00"
 }

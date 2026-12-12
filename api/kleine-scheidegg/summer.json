@@ -9,7 +9,7 @@
    "name": "Bahnen & Lifte",
    "subdivide": true,
    "total": 27,
-   "open": 18,
+   "open": 24,
    "subcategories": [
     {
      "nr": 2,
@@ -22,10 +22,10 @@
        "id": 105,
        "name": "Grindelwald Grund – Holenstein",
        "label": "",
-       "status": "preparation",
-       "statusLabel": "in Vorbereitung",
-       "statusCode": 3,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 13,
        "info": "Betriebszeiten",
        "links": [
@@ -40,10 +40,10 @@
        "id": 109,
        "name": "Holenstein – Männlichen",
        "label": "",
-       "status": "preparation",
-       "statusLabel": "in Vorbereitung",
-       "statusCode": 3,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 14,
        "info": "Betriebszeiten",
        "links": [
@@ -58,10 +58,10 @@
        "id": 106,
        "name": "Grindelwald Grund – Männlichen",
        "label": "",
-       "status": "preparation",
-       "statusLabel": "in Vorbereitung",
-       "statusCode": 3,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 15,
        "info": "Gondelbahn Grindelwald Männlichen · Saisonzeiten: · 07.12.2024 bis 06.04.2025 · 7. Dezember 2024 bis 24. Januar 2025 · ab Grindelwald Terminal: 8.00 – 16.00 Uhr · Letzte Talfahrt ab Männlichen: 16.30 Uhr · 25. Januar bis 6. April 2025 · ab Grindelwald Terminal: 8.00 – 16.30 Uhr · Letzte Talfahrt ab Männlichen",
        "type": "Gondelbahn"
@@ -86,7 +86,7 @@
       }
      ],
      "total": 4,
-     "open": 1
+     "open": 4
     },
     {
      "nr": 1,
@@ -99,10 +99,10 @@
        "id": 122,
        "name": "Wengen – Männlichen",
        "label": "",
-       "status": "preparation",
-       "statusLabel": "in Vorbereitung",
-       "statusCode": 3,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 17,
        "firstRide": "08:15",
        "lastRide": "16:30",
@@ -111,7 +111,7 @@
       }
      ],
      "total": 1,
-     "open": 0
+     "open": 1
     },
     {
      "nr": 11,
@@ -386,10 +386,10 @@
        "id": 117,
        "name": "Läger",
        "label": "",
-       "status": "preparation",
-       "statusLabel": "in Vorbereitung",
-       "statusCode": 3,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 19,
        "firstRide": "09:00",
        "lastRide": "16:30",
@@ -420,10 +420,10 @@
        "id": 108,
        "name": "Gummi",
        "label": "",
-       "status": "preparation",
-       "statusLabel": "in Vorbereitung",
-       "statusCode": 3,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 21,
        "firstRide": "09:00",
        "lastRide": "16:30",
@@ -532,7 +532,7 @@
       }
      ],
      "total": 9,
-     "open": 4
+     "open": 6
     }
    ]
   },
@@ -861,7 +861,7 @@
    "name": "Freizeit & Angebote",
    "subdivide": false,
    "total": 2,
-   "open": 0,
+   "open": 1,
    "subcategories": [
     {
      "nr": 31,
@@ -890,16 +890,16 @@
        "id": 14,
        "name": "Rent NetWork-Mietstelle Männlichen",
        "label": "",
-       "status": "unknown",
-       "statusLabel": "unbekannt",
-       "statusCode": 0,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 4,
        "type": "Ski Vermietung"
       }
      ],
      "total": 1,
-     "open": 0
+     "open": 1
     }
    ]
   },
@@ -908,7 +908,7 @@
    "name": "Gastronomie",
    "subdivide": false,
    "total": 30,
-   "open": 8,
+   "open": 13,
    "subcategories": [
     {
      "nr": 2,
@@ -973,10 +973,10 @@
        "id": 19,
        "name": "Brandegg",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 0,
        "type": "Restaurant"
       },
@@ -984,10 +984,10 @@
        "id": 15,
        "name": "Buschdiglen-Bar",
        "label": "",
-       "status": "unknown",
-       "statusLabel": "unbekannt",
-       "statusCode": 0,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 0,
        "type": "Restaurant"
       },
@@ -1083,10 +1083,10 @@
        "id": 27,
        "name": "Männlichen",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 0,
        "type": "Restaurant"
       },
@@ -1193,10 +1193,10 @@
        "id": 38,
        "name": "Startbar Lauberhorn",
        "label": "",
-       "status": "unknown",
-       "statusLabel": "unbekannt",
-       "statusCode": 0,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 0,
        "type": "Restaurant"
       },
@@ -1204,10 +1204,10 @@
        "id": 36,
        "name": "The Wall Bar",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 0,
        "type": "Restaurant"
       },
@@ -1246,10 +1246,10 @@
       }
      ],
      "total": 30,
-     "open": 8
+     "open": 13
     }
    ]
   }
  ],
- "updated": "2026-12-11T12:43:54+01:00"
+ "updated": "2026-12-12T05:34:08+01:00"
 }
