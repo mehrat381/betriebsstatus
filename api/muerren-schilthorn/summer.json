@@ -169,7 +169,7 @@
    "name": "Gastronomie",
    "subdivide": false,
    "total": 9,
-   "open": 2,
+   "open": 3,
    "subcategories": [
     {
      "nr": 2,
@@ -179,10 +179,10 @@
        "id": 398,
        "name": "Allmendhubel",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 0,
        "type": "Restaurant"
       },
@@ -276,10 +276,10 @@
       }
      ],
      "total": 9,
-     "open": 2
+     "open": 3
     }
    ]
   }
  ],
- "updated": "2026-12-12T05:34:08+01:00"
+ "updated": "2026-12-12T21:11:05+01:00"
 }
