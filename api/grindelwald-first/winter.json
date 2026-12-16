@@ -1031,10 +1031,10 @@
        "id": 44,
        "name": "Schneeschuhtrail - Eiger",
        "label": "S3",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 62,
        "lengthMeter": 5000,
        "type": "Schneeschuhwanderweg"
@@ -1055,10 +1055,10 @@
        "id": 46,
        "name": "Schneeschuhtrail - Panorama",
        "label": "S5",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 64,
        "lengthMeter": 7000,
        "type": "Schneeschuhwanderweg"
@@ -1632,5 +1632,5 @@
    ]
   }
  ],
- "updated": "2026-12-15T12:37:35+01:00"
+ "updated": "2026-12-16T17:15:07+01:00"
 }

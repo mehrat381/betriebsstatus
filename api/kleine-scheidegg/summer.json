@@ -467,7 +467,13 @@
        "sort": 23,
        "firstRide": "09:00",
        "lastRide": "16:45",
-       "info": "Saisonzeiten · 25.12.2025 - 29.3.2026 · Betriebszeiten · Täglich 09:00 - 16:45  hr · Anlagetyp · 4er Sesselbahn · Beförderungskapazität · 1600 Personen/Stunde · Fahrzeit · 3 Minuten",
+       "info": "Saisonzeiten · Betriebszeiten · Täglich 09:00 - 16:45  hr · Anlagetyp · 4er Sesselbahn · Beförderungskapazität · 1600 Personen/Stunde · Fahrzeit · 3 Minuten",
+       "links": [
+        {
+         "text": "Pistendaten",
+         "url": "https://www.jungfrau.ch/de-ch/live/pistendaten/"
+        }
+       ],
        "type": "Sesselbahn 4er"
       },
       {
@@ -1251,5 +1257,5 @@
    ]
   }
  ],
- "updated": "2026-12-13T09:40:54+01:00"
+ "updated": "2026-12-16T17:15:07+01:00"
 }

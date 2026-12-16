@@ -638,7 +638,7 @@
    "name": "Schlittelwege",
    "subdivide": false,
    "total": 2,
-   "open": 0,
+   "open": 1,
    "subcategories": [
     {
      "nr": 9,
@@ -660,17 +660,17 @@
        "id": 616,
        "name": "Bobrun",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 0,
        "lengthMeter": 2000,
        "type": "Schlitteln"
       }
      ],
      "total": 2,
-     "open": 0
+     "open": 1
     }
    ]
   },
@@ -756,22 +756,23 @@
    "name": "Freizeit & Angebote",
    "subdivide": false,
    "total": 5,
-   "open": 1,
+   "open": 0,
    "subcategories": [
     {
-     "nr": 68,
-     "name": "Skicross",
+     "nr": 76,
+     "name": "Ski Spezial",
      "items": [
       {
        "id": 431,
-       "name": "Skicross Maulerhubel",
+       "name": "Slalom race Maulerhubel",
        "label": "",
        "status": "closed",
        "statusLabel": "geschlossen",
        "statusCode": 1,
        "isOpen": false,
        "sort": 0,
-       "type": "Skicross"
+       "website": "https://schilthorn.ch/43/de/Slalom_race",
+       "type": "Ski Spezial"
       }
      ],
      "total": 1,
@@ -785,10 +786,10 @@
        "id": 669,
        "name": "Snowpark Engetal",
        "label": "",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 0,
        "type": "Snowpark"
       },
@@ -816,7 +817,7 @@
       }
      ],
      "total": 3,
-     "open": 1
+     "open": 0
     },
     {
      "nr": 25,
@@ -956,5 +957,5 @@
    ]
   }
  ],
- "updated": "2026-12-16T06:15:49+01:00"
+ "updated": "2026-12-16T17:15:07+01:00"
 }
