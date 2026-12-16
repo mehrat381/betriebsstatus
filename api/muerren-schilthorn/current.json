@@ -29,7 +29,6 @@
        "sort": 1,
        "firstRide": "08:01",
        "lastRide": "17:51",
-       "info": "Betriebszeiten · 08:01 - 17:51 Uhr",
        "website": "https://www.schilthorn.ch",
        "type": "Pendelbahn"
       },
@@ -44,7 +43,6 @@
        "sort": 2,
        "firstRide": "05:53",
        "lastRide": "23:57",
-       "info": "Betriebszeiten · 05:53 - 23:57 Uhr",
        "website": "https://www.schilthorn.ch",
        "type": "Pendelbahn"
       },
@@ -59,7 +57,6 @@
        "sort": 3,
        "firstRide": "05:59",
        "lastRide": "00:04",
-       "info": "Betriebszeiten · 05:59 - 00:04 Uhr",
        "website": "https://www.schilthorn.ch",
        "type": "Pendelbahn"
       },
@@ -74,7 +71,7 @@
        "sort": 4,
        "firstRide": "08:10",
        "lastRide": "17:00",
-       "info": "Betriebszeiten · 08:10 - 17:00 Uhr",
+       "info": "Letzte Bergfahrt für Skifahrer: · 15:00 Uhr bis Schilthorn · 15:10 Uhr bis Birg",
        "type": "Pendelbahn"
       },
       {
@@ -88,7 +85,7 @@
        "sort": 5,
        "firstRide": "08:20",
        "lastRide": "16:50",
-       "info": "Betriebszeiten · 8:20 - 16:50 Uhr",
+       "info": "Letzte Bergfahrt für Skifahrer: · 15:10 Uhr",
        "type": "Pendelbahn"
       }
      ],
@@ -113,7 +110,6 @@
        "sort": 6,
        "firstRide": "09:00",
        "lastRide": "17:00",
-       "info": "Betriebszeiten · 09:00 - 17:00 Uhr",
        "website": "https://www.schilthorn.ch",
        "type": "Standseilbahn"
       }
@@ -142,7 +138,6 @@
        "sort": 7,
        "firstRide": "09:00",
        "lastRide": "16:30",
-       "info": "Betriebszeiten · 09:00 - 16:30 Uhr",
        "website": "https://www.schilthorn.ch",
        "type": "Sesselbahn 2er"
       },
@@ -157,7 +152,6 @@
        "sort": 8,
        "firstRide": "08:30",
        "lastRide": "15:45",
-       "info": "Betriebszeiten · Täglich 08:30-16:15 ab 25.01.2026 16:15",
        "website": "https://www.schilthorn.ch",
        "type": "Sesselbahn 2er"
       },
@@ -172,7 +166,6 @@
        "sort": 9,
        "firstRide": "09:00",
        "lastRide": "16:30",
-       "info": "Betriebszeiten · 09:00 - 16:30 Uhr",
        "website": "https://www.schilthorn.ch",
        "type": "Sesselbahn 2er"
       },
@@ -187,7 +180,6 @@
        "sort": 10,
        "firstRide": "08:30",
        "lastRide": "15:45",
-       "info": "Betriebszeiten · Ab 22.11.2025 täglich 09:00-15:45 · ab 25.01.2026 bis 16:15",
        "website": "https://www.schilthorn.ch",
        "type": "Sesselbahn 2er"
       },
@@ -202,7 +194,6 @@
        "sort": 11,
        "firstRide": "08:30",
        "lastRide": "15:45",
-       "info": "Betriebszeiten · Ab 22.11.2025 täglich 09:00-15:45 · ab 25.01.2026 bis 16:15",
        "website": "https://www.schilthorn.ch",
        "type": "Sesselbahn 4er"
       },
@@ -217,7 +208,6 @@
        "sort": 12,
        "firstRide": "09:00",
        "lastRide": "16:30",
-       "info": "Betriebszeiten · 09:00 - 16:30 Uhr",
        "website": "https://www.schilthorn.ch",
        "type": "Sesselbahn 4er"
       },
@@ -232,7 +222,6 @@
        "sort": 13,
        "firstRide": "09:00",
        "lastRide": "16:30",
-       "info": "Betriebszeiten · 09:00 - 16:30 Uhr",
        "website": "https://www.schilthorn.ch",
        "type": "Sesselbahn 4er"
       },
@@ -247,7 +236,6 @@
        "sort": 14,
        "firstRide": "09:00",
        "lastRide": "16:30",
-       "info": "Betriebszeiten · 09:00 - 16:30 Uhr",
        "website": "https://www.schilthorn.ch",
        "type": "Skilift"
       },
@@ -262,7 +250,6 @@
        "sort": 15,
        "firstRide": "09:00",
        "lastRide": "16:30",
-       "info": "Betriebszeiten · 09:00 - 16:30 Uhr",
        "website": "https://www.schilthorn.ch",
        "type": "Skilift"
       }
@@ -969,5 +956,5 @@
    ]
   }
  ],
- "updated": "2026-12-15T12:37:35+01:00"
+ "updated": "2026-12-16T06:15:49+01:00"
 }
