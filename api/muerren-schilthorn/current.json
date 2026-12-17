@@ -827,9 +827,9 @@
        "id": 295,
        "name": "Snowtubing Winteregg",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
+       "status": "unknown",
+       "statusLabel": "unbekannt",
+       "statusCode": 0,
        "isOpen": false,
        "sort": 0,
        "type": "Snowtube"
@@ -957,5 +957,5 @@
    ]
   }
  ],
- "updated": "2026-12-17T11:23:21+01:00"
+ "updated": "2026-12-17T17:50:17+01:00"
 }
