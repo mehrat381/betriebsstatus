@@ -9,7 +9,7 @@
    "name": "Bahnen & Lifte",
    "subdivide": true,
    "total": 32,
-   "open": 21,
+   "open": 14,
    "subcategories": [
     {
      "nr": 2,
@@ -22,10 +22,10 @@
        "id": 105,
        "name": "Grindelwald Grund – Holenstein",
        "label": "",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 13,
        "info": "Betriebszeiten",
        "links": [
@@ -40,10 +40,10 @@
        "id": 109,
        "name": "Holenstein – Männlichen",
        "label": "",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 14,
        "info": "Betriebszeiten",
        "links": [
@@ -58,10 +58,10 @@
        "id": 106,
        "name": "Grindelwald Grund – Männlichen",
        "label": "",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 15,
        "info": "Gondelbahn Grindelwald Männlichen · Saisonzeiten: · 07.12.2024 bis 06.04.2025 · 7. Dezember 2024 bis 24. Januar 2025 · ab Grindelwald Terminal: 8.00 – 16.00 Uhr · Letzte Talfahrt ab Männlichen: 16.30 Uhr · 25. Januar bis 6. April 2025 · ab Grindelwald Terminal: 8.00 – 16.30 Uhr · Letzte Talfahrt ab Männlichen",
        "type": "Gondelbahn"
@@ -86,7 +86,7 @@
       }
      ],
      "total": 4,
-     "open": 4
+     "open": 1
     },
     {
      "nr": 1,
@@ -99,10 +99,10 @@
        "id": 122,
        "name": "Wengen – Männlichen",
        "label": "",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 17,
        "firstRide": "08:15",
        "lastRide": "16:30",
@@ -111,7 +111,7 @@
       }
      ],
      "total": 1,
-     "open": 1
+     "open": 0
     },
     {
      "nr": 11,
@@ -372,10 +372,10 @@
        "id": 119,
        "name": "Männlichen",
        "label": "",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 18,
        "firstRide": "08:30",
        "lastRide": "16:30",
@@ -386,10 +386,10 @@
        "id": 117,
        "name": "Läger",
        "label": "",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 19,
        "firstRide": "09:00",
        "lastRide": "16:30",
@@ -576,10 +576,10 @@
        "id": 118,
        "name": "Männlichen",
        "label": "",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 31,
        "firstRide": "08:30",
        "lastRide": "16:30",
@@ -602,7 +602,7 @@
       }
      ],
      "total": 14,
-     "open": 3
+     "open": 0
     }
    ]
   },
@@ -1375,7 +1375,7 @@
    "name": "Schlittelwege",
    "subdivide": false,
    "total": 18,
-   "open": 4,
+   "open": 3,
    "subcategories": [
     {
      "nr": 9,
@@ -1549,10 +1549,10 @@
        "id": 205,
        "name": "Eigergletscher - Kleine Scheidegg (Jungfrau Eiger Run)",
        "label": "68",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 14,
        "lengthMeter": 2500,
        "type": "Schlitteln"
@@ -1592,7 +1592,7 @@
       }
      ],
      "total": 18,
-     "open": 4
+     "open": 3
     }
    ]
   },
@@ -1601,7 +1601,7 @@
    "name": "Wanderwege",
    "subdivide": false,
    "total": 15,
-   "open": 9,
+   "open": 8,
    "subcategories": [
     {
      "nr": 2,
@@ -1764,10 +1764,10 @@
        "id": 119,
        "name": "Jungfrau Eiger Run",
        "label": "68",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 41,
        "type": "Wanderweg"
       },
@@ -1784,7 +1784,7 @@
       }
      ],
      "total": 15,
-     "open": 9
+     "open": 8
     }
    ]
   },
@@ -1821,7 +1821,7 @@
    "name": "Freizeit & Angebote",
    "subdivide": false,
    "total": 10,
-   "open": 3,
+   "open": 2,
    "subcategories": [
     {
      "nr": 3,
@@ -1891,16 +1891,16 @@
        "id": 10,
        "name": "Beginner Park Kl.Scheidegg",
        "label": "",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 2,
        "type": "Kinderskiland"
       }
      ],
      "total": 3,
-     "open": 2
+     "open": 1
     },
     {
      "nr": 76,
@@ -2323,5 +2323,5 @@
    ]
   }
  ],
- "updated": "2026-12-18T06:56:42+01:00"
+ "updated": "2026-12-18T13:28:35+01:00"
 }
