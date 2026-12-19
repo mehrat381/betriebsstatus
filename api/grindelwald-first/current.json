@@ -650,7 +650,7 @@
    "name": "Schlittelwege",
    "subdivide": false,
    "total": 11,
-   "open": 2,
+   "open": 3,
    "subcategories": [
     {
      "nr": 9,
@@ -695,10 +695,10 @@
        "id": 184,
        "name": "Bussalp - Holzmatten (Bussalp Run)",
        "label": "50",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 3,
        "lengthMeter": 1500,
        "type": "Schlitteln"
@@ -789,7 +789,7 @@
       }
      ],
      "total": 11,
-     "open": 2
+     "open": 3
     }
    ]
   },
@@ -1109,7 +1109,7 @@
    "name": "Freizeit & Angebote",
    "subdivide": false,
    "total": 18,
-   "open": 5,
+   "open": 6,
    "subcategories": [
     {
      "nr": 3,
@@ -1313,10 +1313,10 @@
        "id": 19,
        "name": "First Glider",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 2,
        "info": "Betriebszeiten · Vorbehältlich Wind- und Wetterverhältnisse. · Information · Je nach Gästeaufkommen kann es zu Wartezeiten kommen.",
        "links": [
@@ -1333,7 +1333,7 @@
       }
      ],
      "total": 2,
-     "open": 0
+     "open": 1
     },
     {
      "nr": 76,
@@ -1418,7 +1418,7 @@
    "name": "Gastronomie",
    "subdivide": false,
    "total": 17,
-   "open": 3,
+   "open": 9,
    "subcategories": [
     {
      "nr": 1,
@@ -1461,16 +1461,16 @@
        "id": 43,
        "name": "Skibar Widderfeldhütte",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 0,
        "type": "Bar"
       }
      ],
      "total": 4,
-     "open": 1
+     "open": 2
     },
     {
      "nr": 2,
@@ -1497,10 +1497,10 @@
        "id": 48,
        "name": "Bort",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 0,
        "type": "Restaurant"
       },
@@ -1519,10 +1519,10 @@
        "id": 50,
        "name": "Bussalp",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 0,
        "type": "Restaurant"
       },
@@ -1552,10 +1552,10 @@
        "id": 54,
        "name": "Genepi",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 0,
        "type": "Restaurant"
       },
@@ -1574,10 +1574,10 @@
        "id": 58,
        "name": "Schreckfeld",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 0,
        "type": "Restaurant"
       },
@@ -1607,10 +1607,10 @@
        "id": 62,
        "name": "Waldspitz",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 0,
        "type": "Restaurant"
       },
@@ -1627,10 +1627,10 @@
       }
      ],
      "total": 13,
-     "open": 2
+     "open": 7
     }
    ]
   }
  ],
- "updated": "2026-12-18T18:50:44+01:00"
+ "updated": "2026-12-19T13:40:10+01:00"
 }

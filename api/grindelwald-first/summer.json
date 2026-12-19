@@ -669,7 +669,7 @@
    "name": "Freizeit & Angebote",
    "subdivide": false,
    "total": 10,
-   "open": 1,
+   "open": 2,
    "subcategories": [
     {
      "nr": 1,
@@ -794,10 +794,10 @@
        "id": 19,
        "name": "First Glider",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 2,
        "info": "Betriebszeiten · Vorbehältlich Wind- und Wetterverhältnisse. · Information · Je nach Gästeaufkommen kann es zu Wartezeiten kommen.",
        "links": [
@@ -825,7 +825,7 @@
       }
      ],
      "total": 3,
-     "open": 0
+     "open": 1
     },
     {
      "nr": 16,
@@ -853,7 +853,7 @@
    "name": "Gastronomie",
    "subdivide": false,
    "total": 15,
-   "open": 2,
+   "open": 6,
    "subcategories": [
     {
      "nr": 2,
@@ -880,10 +880,10 @@
        "id": 48,
        "name": "Bort",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 0,
        "type": "Restaurant"
       },
@@ -891,10 +891,10 @@
        "id": 50,
        "name": "Bussalp",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 0,
        "type": "Restaurant"
       },
@@ -968,10 +968,10 @@
        "id": 58,
        "name": "Schreckfeld",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 0,
        "type": "Restaurant"
       },
@@ -1023,19 +1023,19 @@
        "id": 62,
        "name": "Waldspitz",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 0,
        "type": "Restaurant"
       }
      ],
      "total": 15,
-     "open": 2
+     "open": 6
     }
    ]
   }
  ],
- "updated": "2026-12-18T13:28:35+01:00"
+ "updated": "2026-12-19T13:40:10+01:00"
 }
