@@ -610,7 +610,7 @@
    "nr": 2,
    "name": "Pisten",
    "subdivide": true,
-   "total": 60,
+   "total": 67,
    "open": 23,
    "subcategories": [
     {
@@ -661,7 +661,7 @@
        "statusLabel": "geschlossen",
        "statusCode": 1,
        "isOpen": false,
-       "sort": 26,
+       "sort": 28,
        "lengthMeter": 1710,
        "type": "Blaue Piste"
       },
@@ -673,7 +673,7 @@
        "statusLabel": "offen",
        "statusCode": 2,
        "isOpen": true,
-       "sort": 27,
+       "sort": 29,
        "lengthMeter": 5090,
        "type": "Blaue Piste"
       },
@@ -685,7 +685,7 @@
        "statusLabel": "geschlossen",
        "statusCode": 1,
        "isOpen": false,
-       "sort": 28,
+       "sort": 30,
        "lengthMeter": 2730,
        "type": "Blaue Piste"
       },
@@ -697,7 +697,7 @@
        "statusLabel": "geschlossen",
        "statusCode": 1,
        "isOpen": false,
-       "sort": 30,
+       "sort": 32,
        "lengthMeter": 2260,
        "type": "Blaue Piste"
       },
@@ -709,7 +709,7 @@
        "statusLabel": "geschlossen",
        "statusCode": 1,
        "isOpen": false,
-       "sort": 31,
+       "sort": 33,
        "lengthMeter": 2160,
        "type": "Blaue Piste"
       },
@@ -721,7 +721,7 @@
        "statusLabel": "offen",
        "statusCode": 2,
        "isOpen": true,
-       "sort": 32,
+       "sort": 34,
        "lengthMeter": 1810,
        "type": "Blaue Piste"
       },
@@ -733,7 +733,7 @@
        "statusLabel": "offen",
        "statusCode": 2,
        "isOpen": true,
-       "sort": 35,
+       "sort": 37,
        "lengthMeter": 1400,
        "type": "Blaue Piste"
       },
@@ -745,7 +745,7 @@
        "statusLabel": "geschlossen",
        "statusCode": 1,
        "isOpen": false,
-       "sort": 40,
+       "sort": 42,
        "lengthMeter": 2160,
        "type": "Blaue Piste"
       },
@@ -757,7 +757,7 @@
        "statusLabel": "geschlossen",
        "statusCode": 1,
        "isOpen": false,
-       "sort": 41,
+       "sort": 43,
        "lengthMeter": 3750,
        "type": "Blaue Piste"
       },
@@ -769,7 +769,7 @@
        "statusLabel": "geschlossen",
        "statusCode": 1,
        "isOpen": false,
-       "sort": 42,
+       "sort": 44,
        "type": "Blaue Piste"
       },
       {
@@ -780,7 +780,7 @@
        "statusLabel": "geschlossen",
        "statusCode": 1,
        "isOpen": false,
-       "sort": 43,
+       "sort": 45,
        "type": "Blaue Piste"
       },
       {
@@ -791,7 +791,7 @@
        "statusLabel": "geschlossen",
        "statusCode": 1,
        "isOpen": false,
-       "sort": 44,
+       "sort": 46,
        "lengthMeter": 2280,
        "type": "Blaue Piste"
       },
@@ -803,7 +803,7 @@
        "statusLabel": "geschlossen",
        "statusCode": 1,
        "isOpen": false,
-       "sort": 45,
+       "sort": 47,
        "type": "Blaue Piste"
       },
       {
@@ -814,7 +814,7 @@
        "statusLabel": "geschlossen",
        "statusCode": 1,
        "isOpen": false,
-       "sort": 46,
+       "sort": 48,
        "lengthMeter": 1020,
        "type": "Blaue Piste"
       }
@@ -845,7 +845,7 @@
        "statusLabel": "geschlossen",
        "statusCode": 1,
        "isOpen": false,
-       "sort": 19,
+       "sort": 21,
        "lengthMeter": 500,
        "info": "nicht präpariert · keine Schlusskontrolle",
        "type": "Gelbe Freeride-Piste"
@@ -1002,6 +1002,17 @@
        "type": "Rote Piste"
       },
       {
+       "id": 1312,
+       "name": "Honegg - Furra",
+       "label": "13a",
+       "status": "unknown",
+       "statusLabel": "unbekannt",
+       "statusCode": 0,
+       "isOpen": false,
+       "sort": 18,
+       "type": "Rote Piste"
+      },
+      {
        "id": 96,
        "name": "Inberg",
        "label": "15",
@@ -1009,8 +1020,19 @@
        "statusLabel": "offen",
        "statusCode": 2,
        "isOpen": true,
-       "sort": 18,
+       "sort": 19,
        "lengthMeter": 2160,
+       "type": "Rote Piste"
+      },
+      {
+       "id": 1313,
+       "name": "Inberg unten",
+       "label": "15a",
+       "status": "unknown",
+       "statusLabel": "unbekannt",
+       "statusCode": 0,
+       "isOpen": false,
+       "sort": 20,
        "type": "Rote Piste"
       },
       {
@@ -1021,7 +1043,7 @@
        "statusLabel": "offen",
        "statusCode": 2,
        "isOpen": true,
-       "sort": 20,
+       "sort": 22,
        "lengthMeter": 450,
        "type": "Rote Piste"
       },
@@ -1033,7 +1055,7 @@
        "statusLabel": "offen",
        "statusCode": 2,
        "isOpen": true,
-       "sort": 21,
+       "sort": 23,
        "lengthMeter": 1710,
        "type": "Rote Piste"
       },
@@ -1045,7 +1067,7 @@
        "statusLabel": "geschlossen",
        "statusCode": 1,
        "isOpen": false,
-       "sort": 22,
+       "sort": 24,
        "lengthMeter": 3410,
        "type": "Rote Piste"
       },
@@ -1057,7 +1079,7 @@
        "statusLabel": "geschlossen",
        "statusCode": 1,
        "isOpen": false,
-       "sort": 23,
+       "sort": 25,
        "type": "Rote Piste"
       },
       {
@@ -1068,7 +1090,7 @@
        "statusLabel": "geschlossen",
        "statusCode": 1,
        "isOpen": false,
-       "sort": 24,
+       "sort": 26,
        "lengthMeter": 2500,
        "type": "Rote Piste"
       },
@@ -1080,7 +1102,7 @@
        "statusLabel": "geschlossen",
        "statusCode": 1,
        "isOpen": false,
-       "sort": 25,
+       "sort": 27,
        "lengthMeter": 3730,
        "type": "Rote Piste"
       },
@@ -1092,7 +1114,7 @@
        "statusLabel": "geschlossen",
        "statusCode": 1,
        "isOpen": false,
-       "sort": 29,
+       "sort": 31,
        "lengthMeter": 2390,
        "type": "Rote Piste"
       },
@@ -1104,7 +1126,7 @@
        "statusLabel": "offen",
        "statusCode": 2,
        "isOpen": true,
-       "sort": 33,
+       "sort": 35,
        "lengthMeter": 2050,
        "type": "Rote Piste"
       },
@@ -1116,7 +1138,7 @@
        "statusLabel": "offen",
        "statusCode": 2,
        "isOpen": true,
-       "sort": 38,
+       "sort": 40,
        "lengthMeter": 2050,
        "type": "Rote Piste"
       },
@@ -1128,7 +1150,7 @@
        "statusLabel": "offen",
        "statusCode": 2,
        "isOpen": true,
-       "sort": 39,
+       "sort": 41,
        "lengthMeter": 1020,
        "type": "Rote Piste"
       },
@@ -1140,8 +1162,19 @@
        "statusLabel": "offen",
        "statusCode": 2,
        "isOpen": true,
-       "sort": 49,
+       "sort": 51,
        "lengthMeter": 2040,
+       "type": "Rote Piste"
+      },
+      {
+       "id": 1310,
+       "name": "Wengentäli",
+       "label": "42a",
+       "status": "unknown",
+       "statusLabel": "unbekannt",
+       "statusCode": 0,
+       "isOpen": false,
+       "sort": 52,
        "type": "Rote Piste"
       },
       {
@@ -1152,7 +1185,7 @@
        "statusLabel": "geschlossen",
        "statusCode": 1,
        "isOpen": false,
-       "sort": 50,
+       "sort": 53,
        "lengthMeter": 1380,
        "type": "Rote Piste"
       },
@@ -1164,7 +1197,7 @@
        "statusLabel": "offen",
        "statusCode": 2,
        "isOpen": true,
-       "sort": 51,
+       "sort": 54,
        "lengthMeter": 2160,
        "type": "Rote Piste"
       },
@@ -1176,12 +1209,56 @@
        "statusLabel": "geschlossen",
        "statusCode": 1,
        "isOpen": false,
-       "sort": 54,
+       "sort": 57,
        "lengthMeter": 790,
+       "type": "Rote Piste"
+      },
+      {
+       "id": 1314,
+       "name": "Punchball links",
+       "label": "",
+       "status": "unknown",
+       "statusLabel": "unbekannt",
+       "statusCode": 0,
+       "isOpen": false,
+       "sort": 63,
+       "type": "Rote Piste"
+      },
+      {
+       "id": 1315,
+       "name": "Punchball mitte",
+       "label": "",
+       "status": "unknown",
+       "statusLabel": "unbekannt",
+       "statusCode": 0,
+       "isOpen": false,
+       "sort": 64,
+       "type": "Rote Piste"
+      },
+      {
+       "id": 1316,
+       "name": "Punchball unten",
+       "label": "",
+       "status": "unknown",
+       "statusLabel": "unbekannt",
+       "statusCode": 0,
+       "isOpen": false,
+       "sort": 65,
+       "type": "Rote Piste"
+      },
+      {
+       "id": 1311,
+       "name": "Seeli Motocross",
+       "label": "",
+       "status": "unknown",
+       "statusLabel": "unbekannt",
+       "statusCode": 0,
+       "isOpen": false,
+       "sort": 66,
        "type": "Rote Piste"
       }
      ],
-     "total": 27,
+     "total": 34,
      "open": 15
     },
     {
@@ -1220,7 +1297,7 @@
        "statusLabel": "geschlossen",
        "statusCode": 1,
        "isOpen": false,
-       "sort": 34,
+       "sort": 36,
        "lengthMeter": 900,
        "type": "Schwarze Piste"
       },
@@ -1232,7 +1309,7 @@
        "statusLabel": "geschlossen",
        "statusCode": 1,
        "isOpen": false,
-       "sort": 36,
+       "sort": 38,
        "lengthMeter": 1600,
        "type": "Schwarze Piste"
       },
@@ -1244,7 +1321,7 @@
        "statusLabel": "offen",
        "statusCode": 2,
        "isOpen": true,
-       "sort": 37,
+       "sort": 39,
        "lengthMeter": 2160,
        "type": "Schwarze Piste"
       },
@@ -1256,7 +1333,7 @@
        "statusLabel": "geschlossen",
        "statusCode": 1,
        "isOpen": false,
-       "sort": 47,
+       "sort": 49,
        "lengthMeter": 1700,
        "type": "Schwarze Piste"
       },
@@ -1268,7 +1345,7 @@
        "statusLabel": "geschlossen",
        "statusCode": 1,
        "isOpen": false,
-       "sort": 48,
+       "sort": 50,
        "lengthMeter": 550,
        "type": "Schwarze Piste"
       },
@@ -1280,7 +1357,7 @@
        "statusLabel": "geschlossen",
        "statusCode": 1,
        "isOpen": false,
-       "sort": 52,
+       "sort": 55,
        "lengthMeter": 3290,
        "type": "Schwarze Piste"
       },
@@ -1292,7 +1369,7 @@
        "statusLabel": "geschlossen",
        "statusCode": 1,
        "isOpen": false,
-       "sort": 53,
+       "sort": 56,
        "lengthMeter": 1370,
        "type": "Schwarze Piste"
       },
@@ -1304,7 +1381,7 @@
        "statusLabel": "geschlossen",
        "statusCode": 1,
        "isOpen": false,
-       "sort": 55,
+       "sort": 58,
        "lengthMeter": 1020,
        "type": "Schwarze Piste"
       }
@@ -1324,7 +1401,7 @@
        "statusLabel": "offen",
        "statusCode": 2,
        "isOpen": true,
-       "sort": 56,
+       "sort": 59,
        "lengthMeter": 14000,
        "type": "Talabfahrt"
       },
@@ -1336,7 +1413,7 @@
        "statusLabel": "offen",
        "statusCode": 2,
        "isOpen": true,
-       "sort": 57,
+       "sort": 60,
        "lengthMeter": 30000,
        "type": "Talabfahrt"
       },
@@ -1348,7 +1425,7 @@
        "statusLabel": "offen",
        "statusCode": 2,
        "isOpen": true,
-       "sort": 58,
+       "sort": 61,
        "lengthMeter": 26100,
        "type": "Talabfahrt"
       },
@@ -1360,7 +1437,7 @@
        "statusLabel": "unbekannt",
        "statusCode": 0,
        "isOpen": false,
-       "sort": 59,
+       "sort": 62,
        "lengthMeter": 500,
        "type": "Talabfahrt"
       }
@@ -2323,5 +2400,5 @@
    ]
   }
  ],
- "updated": "2026-12-20T19:55:34+01:00"
+ "updated": "2026-12-21T18:16:52+01:00"
 }
