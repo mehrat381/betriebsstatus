@@ -264,7 +264,7 @@
    "name": "Pisten",
    "subdivide": true,
    "total": 28,
-   "open": 16,
+   "open": 17,
    "subcategories": [
     {
      "nr": 1,
@@ -583,10 +583,10 @@
        "id": 592,
        "name": "Bond",
        "label": "12",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 13,
        "lengthMeter": 510,
        "type": "Schwarze Piste"
@@ -629,7 +629,7 @@
       }
      ],
      "total": 7,
-     "open": 3
+     "open": 4
     }
    ]
   },
@@ -845,7 +845,7 @@
    "name": "Gastronomie",
    "subdivide": false,
    "total": 9,
-   "open": 5,
+   "open": 6,
    "subcategories": [
     {
      "nr": 2,
@@ -877,9 +877,9 @@
        "id": 396,
        "name": "Gimmeln",
        "label": "",
-       "status": "unknown",
-       "statusLabel": "unbekannt",
-       "statusCode": 0,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
        "isOpen": false,
        "sort": 0,
        "type": "Restaurant"
@@ -888,9 +888,9 @@
        "id": 393,
        "name": "Schiltgrathüsi",
        "label": "",
-       "status": "unknown",
-       "statusLabel": "unbekannt",
-       "statusCode": 0,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
        "isOpen": false,
        "sort": 0,
        "type": "Restaurant"
@@ -932,10 +932,10 @@
        "id": 391,
        "name": "Suppenalp",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 0,
        "type": "Restaurant"
       },
@@ -952,10 +952,10 @@
       }
      ],
      "total": 9,
-     "open": 5
+     "open": 6
     }
    ]
   }
  ],
- "updated": "2026-12-21T18:16:52+01:00"
+ "updated": "2026-12-22T15:15:28+01:00"
 }

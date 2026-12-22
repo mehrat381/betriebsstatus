@@ -271,10 +271,10 @@
        "id": 54,
        "name": "Bort - Aellfluh - Grindelwald",
        "label": "14",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 14,
        "type": "Wanderweg"
       },
@@ -480,10 +480,10 @@
        "id": 1289,
        "name": "Rundwanderweg Bussalp",
        "label": "50",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 37,
        "type": "Wanderweg"
       },
@@ -1037,5 +1037,5 @@
    ]
   }
  ],
- "updated": "2026-12-21T18:16:52+01:00"
+ "updated": "2026-12-22T15:15:28+01:00"
 }
