@@ -9,7 +9,7 @@
    "name": "Bahnen & Lifte",
    "subdivide": true,
    "total": 32,
-   "open": 26,
+   "open": 28,
    "subcategories": [
     {
      "nr": 2,
@@ -500,10 +500,10 @@
        "id": 110,
        "name": "Honegg",
        "label": "",
-       "status": "unknown",
-       "statusLabel": "unbekannt",
-       "statusCode": 0,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 26,
        "firstRide": "09:00",
        "lastRide": "16:30",
@@ -540,10 +540,10 @@
        "id": 98,
        "name": "Bumps",
        "label": "",
-       "status": "unknown",
-       "statusLabel": "unbekannt",
-       "statusCode": 0,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 28,
        "firstRide": "09:30",
        "lastRide": "16:30",
@@ -602,7 +602,7 @@
       }
      ],
      "total": 14,
-     "open": 8
+     "open": 10
     }
    ]
   },
@@ -1131,7 +1131,7 @@
       },
       {
        "id": 112,
-       "name": "Punchball",
+       "name": "Punchball (westlicher Arm / oben)",
        "label": "26",
        "status": "open",
        "statusLabel": "offen",
@@ -1143,7 +1143,7 @@
       },
       {
        "id": 1314,
-       "name": "Punchball links",
+       "name": "Punchball (östlicher Arm)",
        "label": "26a",
        "status": "unknown",
        "statusLabel": "unbekannt",
@@ -1154,7 +1154,7 @@
       },
       {
        "id": 1315,
-       "name": "Punchball mitte",
+       "name": "Punchball  (mittlerer Arm)",
        "label": "26b",
        "status": "unknown",
        "statusLabel": "unbekannt",
@@ -1678,7 +1678,7 @@
    "name": "Wanderwege",
    "subdivide": false,
    "total": 15,
-   "open": 9,
+   "open": 10,
    "subcategories": [
     {
      "nr": 2,
@@ -1737,10 +1737,10 @@
        "id": 37,
        "name": "Kleine Scheidegg - Alpiglen (Eiger Run)",
        "label": "64",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 32,
        "lengthMeter": 5500,
        "type": "Wanderweg"
@@ -1861,7 +1861,7 @@
       }
      ],
      "total": 15,
-     "open": 9
+     "open": 10
     }
    ]
   },
@@ -2400,5 +2400,5 @@
    ]
   }
  ],
- "updated": "2026-12-24T15:25:23+01:00"
+ "updated": "2026-12-24T21:10:59+01:00"
 }
