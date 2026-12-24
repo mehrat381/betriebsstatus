@@ -9,7 +9,7 @@
    "name": "Bahnen & Lifte",
    "subdivide": true,
    "total": 10,
-   "open": 7,
+   "open": 6,
    "subcategories": [
     {
      "nr": 2,
@@ -173,10 +173,10 @@
        "id": 137,
        "name": "Schilt",
        "label": "",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 11,
        "firstRide": "09:00",
        "lastRide": "15:30",
@@ -231,7 +231,7 @@
       }
      ],
      "total": 6,
-     "open": 3
+     "open": 2
     }
    ]
   },
@@ -470,9 +470,9 @@
        "id": 155,
        "name": "Grindel",
        "label": "22",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
+       "status": "preparation",
+       "statusLabel": "in Vorbereitung",
+       "statusCode": 3,
        "isOpen": false,
        "sort": 13,
        "lengthMeter": 4070,
@@ -650,7 +650,7 @@
    "name": "Schlittelwege",
    "subdivide": false,
    "total": 11,
-   "open": 4,
+   "open": 5,
    "subcategories": [
     {
      "nr": 9,
@@ -672,9 +672,9 @@
        "id": 186,
        "name": "Bachalpsee - Faulhorn",
        "label": "50",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
+       "status": "preparation",
+       "statusLabel": "in Vorbereitung",
+       "statusCode": 3,
        "isOpen": false,
        "sort": 1,
        "lengthMeter": 6500,
@@ -744,10 +744,10 @@
        "id": 191,
        "name": "Bussalp - Rasthysi - Lochsteinen (Family Run)",
        "label": "56",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 7,
        "lengthMeter": 6500,
        "type": "Schlitteln"
@@ -789,7 +789,7 @@
       }
      ],
      "total": 11,
-     "open": 4
+     "open": 5
     }
    ]
   },
@@ -826,9 +826,9 @@
        "id": 68,
        "name": "Bachalpsee - Faulhorn",
        "label": "50",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
+       "status": "preparation",
+       "statusLabel": "in Vorbereitung",
+       "statusCode": 3,
        "isOpen": false,
        "sort": 34,
        "lengthMeter": 6500,
@@ -1109,7 +1109,7 @@
    "name": "Freizeit & Angebote",
    "subdivide": false,
    "total": 18,
-   "open": 11,
+   "open": 9,
    "subcategories": [
     {
      "nr": 3,
@@ -1291,10 +1291,10 @@
        "id": 17,
        "name": "First Flyer",
        "label": "",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 0,
        "info": "Betriebszeiten · Vorbehältlich Wind- und Wetterverhältnisse. · Information · Je nach Gästeaufkommen kann es zu Wartezeiten kommen.",
        "links": [
@@ -1313,10 +1313,10 @@
        "id": 19,
        "name": "First Glider",
        "label": "",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 2,
        "info": "Betriebszeiten · Vorbehältlich Wind- und Wetterverhältnisse. · Information · Je nach Gästeaufkommen kann es zu Wartezeiten kommen.",
        "links": [
@@ -1333,7 +1333,7 @@
       }
      ],
      "total": 2,
-     "open": 2
+     "open": 0
     },
     {
      "nr": 76,
@@ -1632,5 +1632,5 @@
    ]
   }
  ],
- "updated": "2026-12-23T15:24:36+01:00"
+ "updated": "2026-12-24T15:25:23+01:00"
 }
