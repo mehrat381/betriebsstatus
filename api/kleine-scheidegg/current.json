@@ -1131,7 +1131,7 @@
       },
       {
        "id": 112,
-       "name": "Punchball (westlicher Arm / oben)",
+       "name": "Punchball (westlicher Arm / Eigergletscher)",
        "label": "26",
        "status": "unknown",
        "statusLabel": "unbekannt",
@@ -1165,7 +1165,7 @@
       },
       {
        "id": 1316,
-       "name": "Punchball unten",
+       "name": "Punchball (östlicher Arm unten)",
        "label": "26c",
        "status": "unknown",
        "statusLabel": "unbekannt",
@@ -2400,5 +2400,5 @@
    ]
   }
  ],
- "updated": "2026-12-25T01:18:51+01:00"
+ "updated": "2026-12-25T07:49:37+01:00"
 }
