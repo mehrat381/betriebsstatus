@@ -611,7 +611,7 @@
    "name": "Pisten",
    "subdivide": true,
    "total": 67,
-   "open": 25,
+   "open": 28,
    "subcategories": [
     {
      "nr": 1,
@@ -765,10 +765,10 @@
        "id": 303,
        "name": "Wengernalp - Allmend",
        "label": "36a",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 48,
        "type": "Blaue Piste"
       },
@@ -799,10 +799,10 @@
        "id": 1211,
        "name": "Kleine Scheidegg - Wixi",
        "label": "36",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 51,
        "type": "Blaue Piste"
       },
@@ -810,17 +810,17 @@
        "id": 125,
        "name": "Wengernalp - Wixi",
        "label": "37",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 52,
        "lengthMeter": 1020,
        "type": "Blaue Piste"
       }
      ],
      "total": 17,
-     "open": 6
+     "open": 9
     },
     {
      "nr": 13,
@@ -1039,10 +1039,10 @@
        "id": 1313,
        "name": "Inberg (Arven / unten)",
        "label": "15a",
-       "status": "unknown",
-       "statusLabel": "unbekannt",
-       "statusCode": 0,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 21,
        "type": "Rote Piste"
       },
@@ -1133,10 +1133,10 @@
        "id": 112,
        "name": "Punchball (westlicher Arm / oben)",
        "label": "26",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "unknown",
+       "statusLabel": "unbekannt",
+       "statusCode": 0,
+       "isOpen": false,
        "sort": 36,
        "lengthMeter": 2050,
        "type": "Rote Piste"
@@ -1214,9 +1214,9 @@
        "id": 1310,
        "name": "Wengentäli",
        "label": "42a",
-       "status": "unknown",
-       "statusLabel": "unbekannt",
-       "statusCode": 0,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
        "isOpen": false,
        "sort": 56,
        "type": "Rote Piste"
@@ -2400,5 +2400,5 @@
    ]
   }
  ],
- "updated": "2026-12-24T21:10:59+01:00"
+ "updated": "2026-12-25T01:18:51+01:00"
 }
