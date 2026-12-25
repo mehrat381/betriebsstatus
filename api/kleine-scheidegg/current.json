@@ -9,7 +9,7 @@
    "name": "Bahnen & Lifte",
    "subdivide": true,
    "total": 32,
-   "open": 27,
+   "open": 29,
    "subcategories": [
     {
      "nr": 2,
@@ -540,10 +540,10 @@
        "id": 98,
        "name": "Bumps",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 28,
        "firstRide": "09:30",
        "lastRide": "16:30",
@@ -590,10 +590,10 @@
        "id": 120,
        "name": "Tschuggen",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 32,
        "firstRide": "08:30",
        "lastRide": "16:30",
@@ -602,7 +602,7 @@
       }
      ],
      "total": 14,
-     "open": 9
+     "open": 11
     }
    ]
   },
@@ -611,7 +611,7 @@
    "name": "Pisten",
    "subdivide": true,
    "total": 67,
-   "open": 32,
+   "open": 33,
    "subcategories": [
     {
      "nr": 1,
@@ -765,10 +765,10 @@
        "id": 303,
        "name": "Wengernalp - Allmend",
        "label": "36a",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 48,
        "type": "Blaue Piste"
       },
@@ -820,7 +820,7 @@
       }
      ],
      "total": 17,
-     "open": 10
+     "open": 9
     },
     {
      "nr": 13,
@@ -1086,10 +1086,10 @@
        "id": 103,
        "name": "Scheidegg -> Männlichen",
        "label": "21",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 26,
        "type": "Rote Piste"
       },
@@ -1097,10 +1097,10 @@
        "id": 100,
        "name": "Arven - Skilift Tschuggen",
        "label": "21",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 27,
        "lengthMeter": 2500,
        "type": "Rote Piste"
@@ -1259,7 +1259,7 @@
       }
      ],
      "total": 34,
-     "open": 17
+     "open": 19
     },
     {
      "nr": 3,
@@ -2057,7 +2057,7 @@
    "name": "Gastronomie",
    "subdivide": false,
    "total": 30,
-   "open": 19,
+   "open": 22,
    "subcategories": [
     {
      "nr": 2,
@@ -2111,10 +2111,10 @@
        "id": 18,
        "name": "Bellevue Kleine Scheidegg",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 0,
        "type": "Restaurant"
       },
@@ -2375,10 +2375,10 @@
        "id": 41,
        "name": "Wengeneralp",
        "label": "",
-       "status": "unknown",
-       "statusLabel": "unbekannt",
-       "statusCode": 0,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 0,
        "type": "Restaurant"
       },
@@ -2386,19 +2386,19 @@
        "id": 42,
        "name": "Wöschbar",
        "label": "",
-       "status": "unknown",
-       "statusLabel": "unbekannt",
-       "statusCode": 0,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 0,
        "type": "Restaurant"
       }
      ],
      "total": 30,
-     "open": 19
+     "open": 22
     }
    ]
   }
  ],
- "updated": "2026-12-25T15:37:09+01:00"
+ "updated": "2026-12-25T21:13:26+01:00"
 }
