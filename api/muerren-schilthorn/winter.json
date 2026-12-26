@@ -264,7 +264,7 @@
    "name": "Pisten",
    "subdivide": true,
    "total": 28,
-   "open": 17,
+   "open": 16,
    "subcategories": [
     {
      "nr": 1,
@@ -559,10 +559,10 @@
        "id": 597,
        "name": "Kanonenrohr - Mürren",
        "label": "16",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 5,
        "lengthMeter": 1670,
        "type": "Schwarze Piste"
@@ -629,7 +629,7 @@
       }
      ],
      "total": 7,
-     "open": 4
+     "open": 3
     }
    ]
   },
@@ -957,5 +957,5 @@
    ]
   }
  ],
- "updated": "2026-12-25T15:37:09+01:00"
+ "updated": "2026-12-26T14:22:42+01:00"
 }

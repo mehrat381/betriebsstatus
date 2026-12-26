@@ -611,7 +611,7 @@
    "name": "Pisten",
    "subdivide": true,
    "total": 67,
-   "open": 33,
+   "open": 38,
    "subcategories": [
     {
      "nr": 1,
@@ -657,10 +657,10 @@
        "id": 107,
        "name": "Kleine Scheidegg - Arven",
        "label": "22",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 29,
        "lengthMeter": 1710,
        "type": "Blaue Piste"
@@ -765,10 +765,10 @@
        "id": 303,
        "name": "Wengernalp - Allmend",
        "label": "36a",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 48,
        "type": "Blaue Piste"
       },
@@ -820,7 +820,7 @@
       }
      ],
      "total": 17,
-     "open": 9
+     "open": 11
     },
     {
      "nr": 13,
@@ -886,10 +886,10 @@
        "id": 114,
        "name": "Holenstein - Grindelwald Grund",
        "label": "3",
-       "status": "unknown",
-       "statusLabel": "unbekannt",
-       "statusCode": 0,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 5,
        "lengthMeter": 3070,
        "type": "Rote Piste"
@@ -1259,7 +1259,7 @@
       }
      ],
      "total": 34,
-     "open": 19
+     "open": 20
     },
     {
      "nr": 3,
@@ -1281,10 +1281,10 @@
        "id": 91,
        "name": "Grathula",
        "label": "1",
-       "status": "unknown",
-       "statusLabel": "unbekannt",
-       "statusCode": 0,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 1,
        "lengthMeter": 650,
        "type": "Schwarze Piste"
@@ -1353,10 +1353,10 @@
        "id": 133,
        "name": "Lauberhorn-Start - Hanneggbrücke",
        "label": "45",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 59,
        "lengthMeter": 3290,
        "type": "Schwarze Piste"
@@ -1387,7 +1387,7 @@
       }
      ],
      "total": 10,
-     "open": 2
+     "open": 4
     },
     {
      "nr": 8,
@@ -1973,6 +1973,7 @@
        "statusCode": 2,
        "isOpen": true,
        "sort": 2,
+       "info": "Öffnungszeiten 09:00 - 16:00 · Openiung tiumes 09:00 - 16:00",
        "type": "Kinderskiland"
       }
      ],
@@ -2400,5 +2401,5 @@
    ]
   }
  ],
- "updated": "2026-12-25T21:13:26+01:00"
+ "updated": "2026-12-26T14:22:42+01:00"
 }
