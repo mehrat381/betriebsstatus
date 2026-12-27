@@ -9,7 +9,7 @@
    "name": "Bahnen & Lifte",
    "subdivide": true,
    "total": 27,
-   "open": 26,
+   "open": 27,
    "subcategories": [
     {
      "nr": 2,
@@ -386,10 +386,10 @@
        "id": 117,
        "name": "Läger",
        "label": "",
-       "status": "preparation",
-       "statusLabel": "in Vorbereitung",
-       "statusCode": 3,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 19,
        "firstRide": "09:00",
        "lastRide": "16:30",
@@ -538,7 +538,7 @@
       }
      ],
      "total": 9,
-     "open": 8
+     "open": 9
     }
    ]
   },
@@ -1257,5 +1257,5 @@
    ]
   }
  ],
- "updated": "2026-12-27T09:31:29+01:00"
+ "updated": "2026-12-27T16:41:36+01:00"
 }

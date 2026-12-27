@@ -165,7 +165,7 @@
    "name": "Gastronomie",
    "subdivide": false,
    "total": 9,
-   "open": 6,
+   "open": 8,
    "subcategories": [
     {
      "nr": 2,
@@ -197,10 +197,10 @@
        "id": 396,
        "name": "Gimmeln",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 0,
        "type": "Restaurant"
       },
@@ -208,10 +208,10 @@
        "id": 393,
        "name": "Schiltgrathüsi",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 0,
        "type": "Restaurant"
       },
@@ -272,10 +272,10 @@
       }
      ],
      "total": 9,
-     "open": 6
+     "open": 8
     }
    ]
   }
  ],
- "updated": "2026-12-27T09:31:29+01:00"
+ "updated": "2026-12-27T16:41:36+01:00"
 }
