@@ -264,7 +264,7 @@
    "name": "Pisten",
    "subdivide": true,
    "total": 28,
-   "open": 17,
+   "open": 18,
    "subcategories": [
     {
      "nr": 1,
@@ -274,10 +274,10 @@
        "id": 1196,
        "name": "Riggli",
        "label": "8a",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 0,
        "type": "Blaue Piste"
       },
@@ -391,7 +391,7 @@
       }
      ],
      "total": 10,
-     "open": 7
+     "open": 8
     },
     {
      "nr": 13,
@@ -957,5 +957,5 @@
    ]
   }
  ],
- "updated": "2026-12-27T16:41:36+01:00"
+ "updated": "2026-12-28T17:18:20+01:00"
 }

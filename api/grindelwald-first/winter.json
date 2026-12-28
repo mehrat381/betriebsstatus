@@ -650,7 +650,7 @@
    "name": "Schlittelwege",
    "subdivide": false,
    "total": 11,
-   "open": 6,
+   "open": 5,
    "subcategories": [
     {
      "nr": 9,
@@ -744,10 +744,10 @@
        "id": 191,
        "name": "Bussalp - Rasthysi - Lochsteinen (Family Run)",
        "label": "56",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 7,
        "lengthMeter": 6500,
        "type": "Schlitteln"
@@ -789,7 +789,7 @@
       }
      ],
      "total": 11,
-     "open": 6
+     "open": 5
     }
    ]
   },
@@ -798,7 +798,7 @@
    "name": "Wanderwege",
    "subdivide": false,
    "total": 15,
-   "open": 10,
+   "open": 13,
    "subcategories": [
     {
      "nr": 2,
@@ -931,10 +931,10 @@
        "id": 76,
        "name": "Bussalp - Grindelwald",
        "label": "57",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 46,
        "lengthMeter": 8500,
        "type": "Wanderweg"
@@ -943,10 +943,10 @@
        "id": 77,
        "name": "Bussalp - Lochsteinen",
        "label": "57",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 47,
        "lengthMeter": 6500,
        "type": "Wanderweg"
@@ -955,10 +955,10 @@
        "id": 78,
        "name": "Bussalp - Weidli",
        "label": "57",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 48,
        "lengthMeter": 4000,
        "type": "Wanderweg"
@@ -988,7 +988,7 @@
       }
      ],
      "total": 15,
-     "open": 10
+     "open": 13
     }
    ]
   },
@@ -1418,7 +1418,7 @@
    "name": "Gastronomie",
    "subdivide": false,
    "total": 17,
-   "open": 10,
+   "open": 12,
    "subcategories": [
     {
      "nr": 1,
@@ -1439,9 +1439,9 @@
        "id": 45,
        "name": "Bus Stop Après Ride Bar",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
+       "status": "unknown",
+       "statusLabel": "unbekannt",
+       "statusCode": 0,
        "isOpen": false,
        "sort": 0,
        "type": "Bar"
@@ -1450,9 +1450,9 @@
        "id": 46,
        "name": "Rancher Bar",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
+       "status": "unknown",
+       "statusLabel": "unbekannt",
+       "statusCode": 0,
        "isOpen": false,
        "sort": 0,
        "type": "Bar"
@@ -1480,9 +1480,9 @@
        "id": 47,
        "name": "Berghaus Männdlenen",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
+       "status": "unknown",
+       "statusLabel": "unbekannt",
+       "statusCode": 0,
        "isOpen": false,
        "sort": 0,
        "links": [
@@ -1530,10 +1530,10 @@
        "id": 51,
        "name": "Bärgelegghütte",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 0,
        "type": "Restaurant"
       },
@@ -1541,9 +1541,9 @@
        "id": 52,
        "name": "Faulhorn",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
+       "status": "unknown",
+       "statusLabel": "unbekannt",
+       "statusCode": 0,
        "isOpen": false,
        "sort": 0,
        "type": "Restaurant"
@@ -1618,19 +1618,19 @@
        "id": 63,
        "name": "Weidli Bar",
        "label": "",
-       "status": "unknown",
-       "statusLabel": "unbekannt",
-       "statusCode": 0,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 0,
        "type": "Restaurant"
       }
      ],
      "total": 13,
-     "open": 8
+     "open": 10
     }
    ]
   }
  ],
- "updated": "2026-12-27T16:41:36+01:00"
+ "updated": "2026-12-28T17:18:20+01:00"
 }
