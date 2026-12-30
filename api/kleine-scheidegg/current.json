@@ -611,7 +611,7 @@
    "name": "Pisten",
    "subdivide": true,
    "total": 67,
-   "open": 40,
+   "open": 41,
    "subcategories": [
     {
      "nr": 1,
@@ -1145,10 +1145,10 @@
        "id": 1314,
        "name": "Punchball (östlicher Arm)",
        "label": "26a",
-       "status": "unknown",
-       "statusLabel": "unbekannt",
-       "statusCode": 0,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 37,
        "type": "Rote Piste"
       },
@@ -1259,7 +1259,7 @@
       }
      ],
      "total": 34,
-     "open": 21
+     "open": 22
     },
     {
      "nr": 3,
@@ -2401,5 +2401,5 @@
    ]
   }
  ],
- "updated": "2026-12-27T16:41:36+01:00"
+ "updated": "2026-12-30T11:31:13+01:00"
 }
