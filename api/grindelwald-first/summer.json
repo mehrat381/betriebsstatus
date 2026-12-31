@@ -107,7 +107,7 @@
    "name": "Wanderwege",
    "subdivide": false,
    "total": 46,
-   "open": 9,
+   "open": 8,
    "subcategories": [
     {
      "nr": 2,
@@ -117,10 +117,10 @@
        "id": 49,
        "name": "First - Bachalpsee",
        "label": "1",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 0,
        "type": "Wanderweg"
       },
@@ -621,7 +621,7 @@
       }
      ],
      "total": 46,
-     "open": 9
+     "open": 8
     }
    ]
   },
@@ -1037,5 +1037,5 @@
    ]
   }
  ],
- "updated": "2026-12-28T17:18:20+01:00"
+ "updated": "2026-12-31T20:53:55+01:00"
 }
