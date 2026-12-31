@@ -9,7 +9,7 @@
    "name": "Bahnen & Lifte",
    "subdivide": true,
    "total": 10,
-   "open": 8,
+   "open": 5,
    "subcategories": [
     {
      "nr": 2,
@@ -133,10 +133,10 @@
        "id": 136,
        "name": "Oberjoch",
        "label": "",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 9,
        "firstRide": "09:00",
        "lastRide": "16:00",
@@ -173,10 +173,10 @@
        "id": 137,
        "name": "Schilt",
        "label": "",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 11,
        "firstRide": "09:00",
        "lastRide": "15:30",
@@ -193,10 +193,10 @@
        "id": 130,
        "name": "Bärgelegg",
        "label": "",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 12,
        "firstRide": "09:00",
        "lastRide": "16:00",
@@ -231,7 +231,7 @@
       }
      ],
      "total": 6,
-     "open": 4
+     "open": 1
     }
    ]
   },
@@ -1109,7 +1109,7 @@
    "name": "Freizeit & Angebote",
    "subdivide": false,
    "total": 18,
-   "open": 10,
+   "open": 8,
    "subcategories": [
     {
      "nr": 3,
@@ -1212,10 +1212,10 @@
        "id": 24,
        "name": "Park Oberjoch",
        "label": "",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 8,
        "type": "Diverses"
       },
@@ -1223,10 +1223,10 @@
        "id": 25,
        "name": "Rennstrecke Oberjoch",
        "label": "",
-       "status": "unknown",
-       "statusLabel": "unbekannt",
-       "statusCode": 0,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 9,
        "type": "Diverses"
       },
@@ -1291,10 +1291,10 @@
        "id": 17,
        "name": "First Flyer",
        "label": "",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 0,
        "info": "Betriebszeiten · Vorbehältlich Wind- und Wetterverhältnisse. · Information · Je nach Gästeaufkommen kann es zu Wartezeiten kommen.",
        "links": [
@@ -1333,7 +1333,7 @@
       }
      ],
      "total": 2,
-     "open": 2
+     "open": 1
     },
     {
      "nr": 76,
@@ -1400,16 +1400,16 @@
        "id": 1357,
        "name": "Freestyle-Park  Gänsböden",
        "label": "",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 0,
        "type": "Snowpark"
       }
      ],
      "total": 1,
-     "open": 1
+     "open": 0
     }
    ]
   },
@@ -1632,5 +1632,5 @@
    ]
   }
  ],
- "updated": "2026-12-30T11:31:13+01:00"
+ "updated": "2026-12-31T13:01:50+01:00"
 }
