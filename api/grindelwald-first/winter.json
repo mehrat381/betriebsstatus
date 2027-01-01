@@ -9,7 +9,7 @@
    "name": "Bahnen & Lifte",
    "subdivide": true,
    "total": 10,
-   "open": 8,
+   "open": 5,
    "subcategories": [
     {
      "nr": 2,
@@ -60,10 +60,10 @@
        "id": 134,
        "name": "Schreckfeld – First",
        "label": "",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 5,
        "info": "Betriebszeiten",
        "links": [
@@ -76,7 +76,7 @@
       }
      ],
      "total": 3,
-     "open": 3
+     "open": 2
     },
     {
      "nr": 14,
@@ -133,10 +133,10 @@
        "id": 136,
        "name": "Oberjoch",
        "label": "",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 9,
        "firstRide": "09:00",
        "lastRide": "16:00",
@@ -173,10 +173,10 @@
        "id": 137,
        "name": "Schilt",
        "label": "",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 11,
        "firstRide": "09:00",
        "lastRide": "15:30",
@@ -231,7 +231,7 @@
       }
      ],
      "total": 6,
-     "open": 4
+     "open": 2
     }
    ]
   },
@@ -240,7 +240,7 @@
    "name": "Pisten",
    "subdivide": true,
    "total": 27,
-   "open": 11,
+   "open": 4,
    "subcategories": [
     {
      "nr": 1,
@@ -250,10 +250,10 @@
        "id": 144,
        "name": "Oberjoch blau",
        "label": "1",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 0,
        "lengthMeter": 2580,
        "type": "Blaue Piste"
@@ -262,10 +262,10 @@
        "id": 146,
        "name": "Gemsberg",
        "label": "10",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 3,
        "lengthMeter": 2920,
        "type": "Blaue Piste"
@@ -356,10 +356,10 @@
        "id": 157,
        "name": "Berme",
        "label": "3",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 18,
        "lengthMeter": 3280,
        "type": "Blaue Piste"
@@ -380,10 +380,10 @@
        "id": 1168,
        "name": "Berme",
        "label": "3a",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 20,
        "type": "Blaue Piste"
       },
@@ -403,17 +403,17 @@
        "id": 163,
        "name": "Distelboden",
        "label": "8",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 25,
        "lengthMeter": 1770,
        "type": "Blaue Piste"
       }
      ],
      "total": 14,
-     "open": 6
+     "open": 1
     },
     {
      "nr": 2,
@@ -423,10 +423,10 @@
        "id": 145,
        "name": "Oberjoch rot",
        "label": "1",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 1,
        "lengthMeter": 2110,
        "type": "Rote Piste"
@@ -435,10 +435,10 @@
        "id": 944,
        "name": "Oberjoch Steilhang",
        "label": "2",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 2,
        "type": "Rote Piste"
       },
@@ -516,7 +516,7 @@
       }
      ],
      "total": 8,
-     "open": 4
+     "open": 2
     },
     {
      "nr": 3,
@@ -650,7 +650,7 @@
    "name": "Schlittelwege",
    "subdivide": false,
    "total": 11,
-   "open": 2,
+   "open": 3,
    "subcategories": [
     {
      "nr": 9,
@@ -720,10 +720,10 @@
        "id": 189,
        "name": "First - Schreckfeld",
        "label": "53",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 5,
        "lengthMeter": 3000,
        "type": "Schlitteln"
@@ -744,10 +744,10 @@
        "id": 191,
        "name": "Bussalp - Rasthysi - Lochsteinen (Family Run)",
        "label": "56",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 7,
        "lengthMeter": 6500,
        "type": "Schlitteln"
@@ -756,10 +756,10 @@
        "id": 194,
        "name": "Bussalp - Weidli ( City Run )",
        "label": "57",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 9,
        "lengthMeter": 4000,
        "type": "Schlitteln"
@@ -789,7 +789,7 @@
       }
      ],
      "total": 11,
-     "open": 2
+     "open": 3
     }
    ]
   },
@@ -798,7 +798,7 @@
    "name": "Wanderwege",
    "subdivide": false,
    "total": 15,
-   "open": 11,
+   "open": 9,
    "subcategories": [
     {
      "nr": 2,
@@ -873,10 +873,10 @@
        "id": 71,
        "name": "First - Waldspitz",
        "label": "51",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 39,
        "type": "Wanderweg"
       },
@@ -896,10 +896,10 @@
        "id": 73,
        "name": "First - Schreckfeld",
        "label": "53",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 43,
        "lengthMeter": 3000,
        "type": "Wanderweg"
@@ -988,7 +988,7 @@
       }
      ],
      "total": 15,
-     "open": 11
+     "open": 9
     }
    ]
   },
@@ -1109,7 +1109,7 @@
    "name": "Freizeit & Angebote",
    "subdivide": false,
    "total": 18,
-   "open": 8,
+   "open": 4,
    "subcategories": [
     {
      "nr": 3,
@@ -1182,9 +1182,9 @@
        "id": 33,
        "name": "Abendfahrten Bussalp",
        "label": "",
-       "status": "unknown",
-       "statusLabel": "unbekannt",
-       "statusCode": 0,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
        "isOpen": false,
        "sort": 24,
        "type": "Bushaltestelle"
@@ -1201,10 +1201,10 @@
        "id": 30,
        "name": "Fun Slope",
        "label": "",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 5,
        "type": "Diverses"
       },
@@ -1223,10 +1223,10 @@
        "id": 25,
        "name": "Rennstrecke Oberjoch",
        "label": "",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 9,
        "type": "Diverses"
       },
@@ -1243,7 +1243,7 @@
       }
      ],
      "total": 4,
-     "open": 2
+     "open": 0
     },
     {
      "nr": 31,
@@ -1313,10 +1313,10 @@
        "id": 19,
        "name": "First Glider",
        "label": "",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 2,
        "info": "Betriebszeiten · Vorbehältlich Wind- und Wetterverhältnisse. · Information · Je nach Gästeaufkommen kann es zu Wartezeiten kommen.",
        "links": [
@@ -1333,7 +1333,7 @@
       }
      ],
      "total": 2,
-     "open": 1
+     "open": 0
     },
     {
      "nr": 76,
@@ -1362,16 +1362,16 @@
        "id": 27,
        "name": "Schlittenvermietung",
        "label": "",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 10,
        "type": "Ski Vermietung"
       }
      ],
      "total": 1,
-     "open": 1
+     "open": 0
     },
     {
      "nr": 68,
@@ -1418,7 +1418,7 @@
    "name": "Gastronomie",
    "subdivide": false,
    "total": 17,
-   "open": 12,
+   "open": 11,
    "subcategories": [
     {
      "nr": 1,
@@ -1461,16 +1461,16 @@
        "id": 43,
        "name": "Skibar Widderfeldhütte",
        "label": "",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 0,
        "type": "Bar"
       }
      ],
      "total": 4,
-     "open": 2
+     "open": 1
     },
     {
      "nr": 2,
@@ -1552,10 +1552,10 @@
        "id": 54,
        "name": "Genepi",
        "label": "",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 0,
        "type": "Restaurant"
       },
@@ -1585,10 +1585,10 @@
        "id": 60,
        "name": "Steintorbar",
        "label": "",
-       "status": "closed",
-       "statusLabel": "geschlossen",
-       "statusCode": 1,
-       "isOpen": false,
+       "status": "open",
+       "statusLabel": "offen",
+       "statusCode": 2,
+       "isOpen": true,
        "sort": 0,
        "type": "Restaurant"
       },
@@ -1632,5 +1632,5 @@
    ]
   }
  ],
- "updated": "2026-12-31T20:53:55+01:00"
+ "updated": "2027-01-01T09:50:11+01:00"
 }
