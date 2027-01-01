@@ -264,7 +264,7 @@
    "name": "Pisten",
    "subdivide": true,
    "total": 28,
-   "open": 11,
+   "open": 0,
    "subcategories": [
     {
      "nr": 1,
@@ -285,10 +285,10 @@
        "id": 585,
        "name": "Bob-Run",
        "label": "6",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 2,
        "lengthMeter": 3210,
        "type": "Blaue Piste"
@@ -309,10 +309,10 @@
        "id": 599,
        "name": "Hindenburg",
        "label": "20",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 6,
        "lengthMeter": 3850,
        "type": "Blaue Piste"
@@ -321,10 +321,10 @@
        "id": 581,
        "name": "Dreistern",
        "label": "2",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 8,
        "lengthMeter": 2570,
        "type": "Blaue Piste"
@@ -333,10 +333,10 @@
        "id": 583,
        "name": "Maulerhubel",
        "label": "4",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 9,
        "lengthMeter": 1670,
        "type": "Blaue Piste"
@@ -345,10 +345,10 @@
        "id": 586,
        "name": "Allmi",
        "label": "7",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 10,
        "lengthMeter": 1800,
        "type": "Blaue Piste"
@@ -369,10 +369,10 @@
        "id": 602,
        "name": "Gimmeln",
        "label": "23",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 20,
        "lengthMeter": 1670,
        "type": "Blaue Piste"
@@ -391,7 +391,7 @@
       }
      ],
      "total": 10,
-     "open": 6
+     "open": 0
     },
     {
      "nr": 13,
@@ -444,10 +444,10 @@
        "id": 1257,
        "name": "Palace-Run",
        "label": "5a",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 0,
        "type": "Rote Piste"
       },
@@ -455,10 +455,10 @@
        "id": 584,
        "name": "Palace-Run",
        "label": "5",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 1,
        "lengthMeter": 2310,
        "type": "Rote Piste"
@@ -467,10 +467,10 @@
        "id": 580,
        "name": "Winteregg - Oberberg",
        "label": "1",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 7,
        "lengthMeter": 1540,
        "type": "Rote Piste"
@@ -503,10 +503,10 @@
        "id": 601,
        "name": "Suppen / Rad",
        "label": "22",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 19,
        "lengthMeter": 1030,
        "type": "Rote Piste"
@@ -537,7 +537,7 @@
       }
      ],
      "total": 9,
-     "open": 4
+     "open": 0
     },
     {
      "nr": 3,
@@ -619,17 +619,17 @@
        "id": 1113,
        "name": "Kandahar",
        "label": "21",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 18,
        "lengthMeter": 1160,
        "type": "Schwarze Piste"
       }
      ],
      "total": 7,
-     "open": 1
+     "open": 0
     }
    ]
   },
@@ -638,7 +638,7 @@
    "name": "Schlittelwege",
    "subdivide": false,
    "total": 2,
-   "open": 2,
+   "open": 0,
    "subcategories": [
     {
      "nr": 9,
@@ -648,10 +648,10 @@
        "id": 615,
        "name": "Apollo",
        "label": "",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 0,
        "lengthMeter": 3100,
        "type": "Schlitteln"
@@ -660,17 +660,17 @@
        "id": 616,
        "name": "Bobrun",
        "label": "",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 0,
        "lengthMeter": 2000,
        "type": "Schlitteln"
       }
      ],
      "total": 2,
-     "open": 2
+     "open": 0
     }
    ]
   },
@@ -679,7 +679,7 @@
    "name": "Wanderwege",
    "subdivide": false,
    "total": 5,
-   "open": 5,
+   "open": 0,
    "subcategories": [
     {
      "nr": 2,
@@ -689,10 +689,10 @@
        "id": 413,
        "name": "Mürren - Gimmeln",
        "label": "40",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 0,
        "lengthMeter": 1500,
        "type": "Wanderweg"
@@ -701,10 +701,10 @@
        "id": 414,
        "name": "Gimmeln - Schiltgrat",
        "label": "41",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 1,
        "lengthMeter": 2500,
        "type": "Wanderweg"
@@ -713,10 +713,10 @@
        "id": 415,
        "name": "Mürren - Sonnenberg",
        "label": "42",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 2,
        "lengthMeter": 1500,
        "type": "Wanderweg"
@@ -725,10 +725,10 @@
        "id": 417,
        "name": "Mürren - Winteregg",
        "label": "44",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 3,
        "lengthMeter": 2500,
        "type": "Wanderweg"
@@ -737,17 +737,17 @@
        "id": 419,
        "name": "Mürren - Gimmelwald",
        "label": "45",
-       "status": "open",
-       "statusLabel": "offen",
-       "statusCode": 2,
-       "isOpen": true,
+       "status": "closed",
+       "statusLabel": "geschlossen",
+       "statusCode": 1,
+       "isOpen": false,
        "sort": 4,
        "lengthMeter": 1000,
        "type": "Wanderweg"
       }
      ],
      "total": 5,
-     "open": 5
+     "open": 0
     }
    ]
   },
@@ -957,5 +957,5 @@
    ]
   }
  ],
- "updated": "2027-01-01T18:13:32+01:00"
+ "updated": "2027-01-01T23:47:34+01:00"
 }
